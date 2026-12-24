@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="t d">
+<title id="t">UGC Guidelines for Research Publications</title>
+<desc id="d">Zeel Journal blog banner, article 05</desc>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0F2942"/><stop offset="1" stop-color="#0B1F33"/></linearGradient>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#FFFFFF" stroke-opacity="0.05" stroke-width="1"/></pattern>
+</defs>
+<rect width="1200" height="630" fill="url(#bg)"/>
+<rect width="1200" height="630" fill="url(#grid)"/>
+<circle cx="1010" cy="315" r="250" fill="#173C5E" opacity="0.55"/>
+<circle cx="1010" cy="315" r="205" fill="none" stroke="#C88A1E" stroke-opacity="0.55" stroke-width="2"/>
+<rect x="0" y="0" width="14" height="630" fill="#C88A1E"/>
+<text x="80" y="110" font-family="'Plus Jakarta Sans', Arial, Helvetica, sans-serif" font-size="22" font-weight="700" letter-spacing="4" fill="#C88A1E">Zeel Journal BLOG  •  ARTICLE 05</text>
+<rect x="80" y="132" width="90" height="4" fill="#C88A1E"/>
+<text x="80" y="260" font-family="Merriweather, Georgia, 'Times New Roman', serif" font-size="52" font-weight="700" fill="#FFFFFF"><tspan x="80" dy="0">UGC Guidelines for</tspan><tspan x="80" dy="62">Research Publications</tspan></text>
+<text x="80" y="420" font-family="'Plus Jakarta Sans', Arial, Helvetica, sans-serif" font-size="28" fill="#F6E8C8">Academic Integrity &amp; Ethical Publishing</text>
+<line x1="80" y1="520" x2="640" y2="520" stroke="#FFFFFF" stroke-opacity="0.25"/>
+<text x="80" y="560" font-family="Merriweather, Georgia, serif" font-size="22" font-weight="700" fill="#FFFFFF">Zeel Multidisciplinary Research Journal</text>
+<text x="80" y="591" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="18" fill="#B8C7D6">Open-Access  •  Peer-Reviewed  •  Multidisciplinary</text>
+<g transform="translate(830 135)">
+<polygon points="170,30 310,100 30,100" fill="#FFFFFF"/>
+<rect x="30" y="100" width="280" height="14" fill="#C88A1E"/>
+<rect x="55" y="125" width="32" height="140" rx="4" fill="#FFFFFF" opacity="0.96"/>
+<rect x="115" y="125" width="32" height="140" rx="4" fill="#FFFFFF" opacity="0.96"/>
+<rect x="193" y="125" width="32" height="140" rx="4" fill="#FFFFFF" opacity="0.96"/>
+<rect x="253" y="125" width="32" height="140" rx="4" fill="#FFFFFF" opacity="0.96"/>
+<rect x="30" y="265" width="280" height="14" fill="#C88A1E"/>
+<rect x="15" y="285" width="310" height="18" rx="3" fill="#FFFFFF"/>
+<circle cx="170" cy="68" r="14" fill="#0F2942"/></g>
+</svg>

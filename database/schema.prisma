@@ -1,0 +1,887 @@
+generator client {
+  provider      = "prisma-client-js"
+  // "rhel-openssl-3.0.x" is the engine Netlify Functions (Amazon Linux) need.
+  binaryTargets = ["native", "rhel-openssl-3.0.x"]
+}
+
+datasource db {
+  provider  = "postgresql"
+  url       = env("DATABASE_URL")
+  directUrl = env("DIRECT_URL")
+}
+
+enum IssueType {
+  REGULAR
+  SPECIAL_CONFERENCE
+}
+
+enum BoardRole {
+  EDITOR_IN_CHIEF
+  ASSOCIATE_EDITOR
+  ADVISORY_BOARD
+}
+
+enum UserRole {
+  SUPER_ADMIN
+  EDITOR_IN_CHIEF
+  EDITOR
+  REVIEWER
+  FINANCE
+  PUBLICATION
+  CONTENT
+}
+
+enum SubmissionStatus {
+  SUBMITTED
+  SCREENING
+  UNDER_REVIEW
+  REVISION_REQUIRED
+  REVISION_SUBMITTED
+  ACCEPTED
+  REJECTED
+  PUBLISHED
+}
+
+enum FileCategory {
+  ORIGINAL_MANUSCRIPT
+  BLINDED_REVIEW_COPY
+  PLAGIARISM_REPORT
+  AI_REPORT
+  REVISED_MANUSCRIPT
+  RESPONSE_TO_REVIEWERS
+  GALLEY_PROOF
+  FINAL_PDF
+}
+
+enum ReviewStatus {
+  PENDING
+  COMPLETED
+}
+
+enum ReviewInvitationStatus {
+  INVITED
+  ACCEPTED
+  DECLINED
+  EXPIRED
+  COMPLETED
+}
+
+enum EditorialDecisionType {
+  MOVE_TO_REVIEW
+  MINOR_REVISION
+  MAJOR_REVISION
+  ACCEPT
+  REJECT
+}
+
+enum EditorialNoteVisibility {
+  INTERNAL_ONLY
+  AUTHOR_VISIBLE
+}
+
+enum ReviewRecommendation {
+  ACCEPT
+  MINOR_REVISION
+  MAJOR_REVISION
+  REJECT
+}
+
+enum Currency {
+  INR
+  USD
+}
+
+enum PaymentStatus {
+  PENDING
+  INITIATED
+  AUTHORIZED
+  VERIFIED
+  FAILED
+  EXPIRED
+  CANCELLED
+  REFUNDED
+  PARTIALLY_REFUNDED
+  DISPUTED
+}
+
+enum PaymentGateway {
+  RAZORPAY
+  MANUAL_UTR
+  BANK_TRANSFER
+}
+
+enum AuditEntityType {
+  SUBMISSION
+  ARTICLE
+  ISSUE
+  CMS
+  USER
+  FINANCE
+  INQUIRY
+  SETTINGS
+}
+
+enum InquiryStatus {
+  NEW
+  IN_PROGRESS
+  RESOLVED
+  ARCHIVED
+}
+
+enum ApplicationStatus {
+  PENDING
+  APPROVED
+  REJECTED
+}
+
+enum ArticleVersionLabel {
+  ORIGINAL
+  CORRECTED_VERSION
+  RETRACTED_WATERMARKED
+}
+
+enum ArticleNoticeType {
+  CORRECTION
+  EXPRESSION_OF_CONCERN
+  RETRACTION
+}
+
+enum CertificateType {
+  AUTHOR
+  REVIEWER
+  EDITOR
+}
+
+enum CertificateStatus {
+  ACTIVE
+  REVOKED
+}
+
+enum TemplateCategory {
+  MANUSCRIPT_TEMPLATE
+  COPYRIGHT_FORM
+  UNDERTAKING_FORM
+  POLICY_DOC
+}
+
+enum BlogStatus {
+  DRAFT
+  PUBLISHED
+  SCHEDULED
+}
+
+enum NotificationRecipientType {
+  AUTHOR
+  STAFF
+}
+
+enum DoiProvider {
+  CROSSREF
+  ZENODO
+  MANUAL
+}
+
+enum DoiDepositStatus {
+  EXPORTED_READY
+  SUBMITTED
+  REGISTERED
+  FAILED
+}
+
+model JournalSetting {
+  id          String   @id @default(cuid())
+  key         String   @unique
+  value       String   @db.Text
+  description String?
+  updatedAt   DateTime @updatedAt
+
+  @@index([key])
+}
+
+model Announcement {
+  id         String    @id @default(cuid())
+  text       String    @db.Text
+  ctaLabel   String
+  ctaUrl     String
+  isActive   Boolean   @default(true)
+  isArchived Boolean   @default(false)
+  startsAt   DateTime?
+  endsAt     DateTime?
+  createdAt  DateTime  @default(now())
+  updatedAt  DateTime  @updatedAt
+
+  @@index([isActive])
+}
+
+model DownloadTemplate {
+  id            String           @id @default(cuid())
+  title         String
+  fileType      String
+  fileUrl       String
+  versionLabel  String           @default("v1.0")
+  effectiveDate DateTime         @default(now())
+  category      TemplateCategory @default(MANUSCRIPT_TEMPLATE)
+  isActive      Boolean          @default(true)
+  createdAt     DateTime         @default(now())
+  updatedAt     DateTime         @updatedAt
+}
+
+model Faq {
+  id           String   @id @default(cuid())
+  category     String
+  question     String   @db.Text
+  answer       String   @db.Text
+  questionHi   String?  @db.Text
+  answerHi     String?  @db.Text
+  questionMr   String?  @db.Text
+  answerMr     String?  @db.Text
+  displayOrder Int      @default(0)
+  isVisible    Boolean  @default(true)
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+
+  @@index([category, displayOrder])
+}
+
+model CmsPageContent {
+  id             String   @id @default(uuid())
+  pageKey        String   @unique
+  titleEn        String
+  titleHi        String?
+  titleMr        String?
+  bodyEn         String   @db.Text
+  bodyHi         String?  @db.Text
+  bodyMr         String?  @db.Text
+  seoTitle       String?
+  seoDescription String?  @db.Text
+  updatedById    String?
+  updatedAt      DateTime @updatedAt
+  updatedBy      User?    @relation(fields: [updatedById], references: [id], onDelete: SetNull)
+}
+
+model IndexingPartner {
+  id           String  @id @default(uuid())
+  name         String
+  logoUrl      String?
+  profileUrl   String?
+  badgeNote    String?
+  displayOrder Int     @default(0)
+  isActive     Boolean @default(true)
+
+  @@index([displayOrder, isActive])
+}
+
+model VisitorMetric {
+  id        String   @id @default(cuid())
+  key       String   @unique
+  count     Int      @default(0)
+  updatedAt DateTime @updatedAt
+}
+
+model SubjectArea {
+  id           String   @id @default(cuid())
+  name         String   @unique
+  code         String
+  description  String   @db.Text
+  displayOrder Int      @default(0)
+  isActive     Boolean  @default(true)
+  createdAt    DateTime @default(now())
+
+  @@index([displayOrder])
+}
+
+model ContactInquiry {
+  id           String        @id @default(cuid())
+  name         String
+  email        String
+  subject      String
+  message      String        @db.Text
+  status       InquiryStatus @default(NEW)
+  assignedToId String?
+  adminReply   String?       @db.Text
+  repliedAt    DateTime?
+  createdAt    DateTime      @default(now())
+  assignedTo   User?         @relation(fields: [assignedToId], references: [id], onDelete: SetNull)
+
+  @@index([status, createdAt])
+}
+
+model User {
+  id                   String                 @id @default(uuid())
+  fullName             String
+  email                String                 @unique
+  passwordHash         String
+  role                 UserRole
+  permissions          String[]               @default([])
+  specialization       String?
+  expertiseKeywords    String[]               @default([])
+  institution          String?
+  orcidUrl             String?
+  orcidId              String?
+  orcidVerifiedAt      DateTime?
+  isAvailable          Boolean                @default(true)
+  isActive             Boolean                @default(true)
+  lastLoginAt          DateTime?
+  deactivatedReason    String?
+  createdAt            DateTime               @default(now())
+  reviews              ReviewAssignment[]
+  verifiedPayments     SubmissionPayment[]    @relation("PaymentVerifier")
+  auditLogs            AuditLog[]
+  handledSubmissions   Submission[]           @relation("HandlingEditor")
+  editorialDecisions   EditorialDecision[]
+  editorialNotes       EditorialNote[]
+  assignedInquiries    ContactInquiry[]
+  reviewedApplications EditorialApplication[]
+  issuedNotices        ArticleNotice[]
+  certificates         CertificateRecord[]
+  cmsUpdates           CmsPageContent[]
+  notifications        InAppNotification[]    @relation("StaffNotifications")
+  doiDeposits          DoiDepositLog[]
+
+  @@index([role, isActive])
+}
+
+model AuthorUser {
+  id              String              @id @default(uuid())
+  fullName        String
+  email           String              @unique
+  passwordHash    String
+  mobile          String?
+  designation     String?
+  institution     String?
+  orcidId         String?
+  orcidVerifiedAt DateTime?
+  createdAt       DateTime            @default(now())
+  submissions     Submission[]
+  notifications   InAppNotification[] @relation("AuthorNotifications")
+}
+
+model Submission {
+  id                   String              @id @default(uuid())
+  paperId              String              @unique
+  registrationId       String              @unique
+  authorUserId         String?
+  handlingEditorId     String?
+  previousPaperId      String?
+  currentRound         Int                 @default(1)
+  title                String              @db.Text
+  researchArea         String
+  language             String
+  manuscriptFileUrl    String
+  plagiarismReportUrl  String?
+  aiReportUrl          String?
+  addressLine1         String
+  addressLine2         String?
+  city                 String
+  state                String
+  country              String              @default("India")
+  pincode              String
+  declarationsAccepted Boolean             @default(false)
+  fundingStatement     String?             @db.Text
+  ethicsApproval       String?             @db.Text
+  conflictOfInterest   String?             @db.Text
+  dataAvailability     String?             @db.Text
+  aiUseDisclosure      String?             @db.Text
+  status               SubmissionStatus    @default(SUBMITTED)
+  galleyProofUrl       String?
+  proofSentAt          DateTime?
+  authorProofApproved  Boolean             @default(false)
+  authorProofNotes     String?             @db.Text
+  productionChecklist  Json?
+  submittedAt          DateTime            @default(now())
+  authorUser           AuthorUser?         @relation(fields: [authorUserId], references: [id], onDelete: SetNull)
+  handlingEditor       User?               @relation("HandlingEditor", fields: [handlingEditorId], references: [id], onDelete: SetNull)
+  authors              SubmissionAuthor[]
+  files                SubmissionFile[]
+  reviews              ReviewAssignment[]
+  decisions            EditorialDecision[]
+  notes                EditorialNote[]
+  payment              SubmissionPayment?
+
+  @@index([paperId])
+  @@index([registrationId])
+  @@index([authorUserId])
+  @@index([handlingEditorId])
+  @@index([status, submittedAt])
+}
+
+model SubmissionAuthor {
+  id              String     @id @default(uuid())
+  submissionId    String
+  authorOrder     Int
+  isCorresponding Boolean    @default(false)
+  fullName        String
+  designation     String
+  institution     String
+  email           String
+  mobile          String
+  submission      Submission @relation(fields: [submissionId], references: [id], onDelete: Cascade)
+
+  @@index([submissionId, authorOrder])
+}
+
+model ReviewAssignment {
+  id                            String                 @id @default(uuid())
+  submissionId                  String
+  reviewerId                    String
+  roundNumber                   Int                    @default(1)
+  invitationStatus              ReviewInvitationStatus @default(INVITED)
+  conflictDeclared              Boolean                @default(false)
+  conflictNotes                 String?                @db.Text
+  dueDate                       DateTime               @default(now())
+  invitedAt                     DateTime               @default(now())
+  respondedAt                   DateTime?
+  status                        ReviewStatus           @default(PENDING)
+  recommendation                ReviewRecommendation?
+  scores                        Json?
+  comments                      String?                @db.Text
+  commentsForAuthor             String?                @db.Text
+  confidentialCommentsForEditor String?                @db.Text
+  assignedAt                    DateTime               @default(now())
+  reviewedAt                    DateTime?
+  submission                    Submission             @relation(fields: [submissionId], references: [id], onDelete: Cascade)
+  reviewer                      User                   @relation(fields: [reviewerId], references: [id])
+
+  @@unique([submissionId, reviewerId, roundNumber])
+  @@index([reviewerId, status])
+  @@index([reviewerId, invitationStatus])
+}
+
+model SubmissionFile {
+  id               String       @id @default(uuid())
+  submissionId     String
+  roundNumber      Int          @default(1)
+  fileCategory     FileCategory
+  storageKey       String
+  safeDownloadName String
+  uploadedByRole   String
+  uploadedAt       DateTime     @default(now())
+  submission       Submission   @relation(fields: [submissionId], references: [id], onDelete: Cascade)
+
+  @@index([submissionId, roundNumber, fileCategory])
+}
+
+model EditorialDecision {
+  id              String                @id @default(uuid())
+  submissionId    String
+  roundNumber     Int
+  decision        EditorialDecisionType
+  decisionLetter  String                @db.Text
+  revisionDueDate DateTime?
+  decidedById     String
+  decidedAt       DateTime              @default(now())
+  submission      Submission            @relation(fields: [submissionId], references: [id], onDelete: Cascade)
+  decidedBy       User                  @relation(fields: [decidedById], references: [id])
+
+  @@index([submissionId, roundNumber])
+}
+
+model EditorialNote {
+  id           String                  @id @default(uuid())
+  submissionId String
+  authorId     String
+  visibility   EditorialNoteVisibility @default(INTERNAL_ONLY)
+  message      String                  @db.Text
+  createdAt    DateTime                @default(now())
+  submission   Submission              @relation(fields: [submissionId], references: [id], onDelete: Cascade)
+  author       User                    @relation(fields: [authorId], references: [id])
+
+  @@index([submissionId, createdAt])
+}
+
+model SubmissionPayment {
+  id                      String         @id @default(uuid())
+  submissionId            String         @unique
+  currency                Currency       @default(INR)
+  amount                  Decimal        @default(900.00) @db.Decimal(10, 2)
+  gateway                 PaymentGateway @default(MANUAL_UTR)
+  paymentMethod           String?
+  transactionRef          String?
+  razorpayOrderId         String?        @unique
+  razorpayPaymentId       String?        @unique
+  payerName               String?
+  payerEmail              String?
+  invoiceNumber           String?        @unique
+  invoicePdfKey           String?
+  refundAmount            Decimal?       @db.Decimal(10, 2)
+  refundRef               String?
+  refundReason            String?        @db.Text
+  refundedAt              DateTime?
+  reconciledAt            DateTime?
+  reconciliationNotes     String?        @db.Text
+  receiptNotes            String?        @db.Text
+  submittedAt             DateTime?
+  expiresAt               DateTime?
+  paymentStatus           PaymentStatus  @default(PENDING)
+  copyrightFormReceived   Boolean        @default(false)
+  undertakingFormReceived Boolean        @default(false)
+  verifiedById            String?
+  verifiedAt              DateTime?
+  submission              Submission     @relation(fields: [submissionId], references: [id], onDelete: Cascade)
+  verifiedBy              User?          @relation("PaymentVerifier", fields: [verifiedById], references: [id])
+
+  @@index([paymentStatus, currency])
+}
+
+model InvoiceSequence {
+  year       Int @id
+  lastNumber Int @default(0)
+}
+
+model PaymentWebhookEvent {
+  id                String    @id @default(uuid())
+  provider          String    @default("RAZORPAY")
+  eventId           String    @unique
+  eventType         String
+  razorpayOrderId   String?
+  razorpayPaymentId String?
+  payload           Json
+  processed         Boolean   @default(false)
+  processedAt       DateTime?
+  errorMessage      String?   @db.Text
+  receivedAt        DateTime  @default(now())
+
+  @@index([eventType, receivedAt])
+}
+
+model AuditLog {
+  id         String          @id @default(uuid())
+  actorId    String
+  entityType AuditEntityType
+  entityId   String
+  action     String
+  details    Json
+  createdAt  DateTime        @default(now())
+  actor      User            @relation(fields: [actorId], references: [id])
+
+  @@index([entityType, entityId])
+  @@index([createdAt])
+}
+
+model IdSequence {
+  year       Int @id
+  lastNumber Int @default(0)
+}
+
+model Volume {
+  id              String   @id @default(uuid())
+  volumeNumber    Int      @unique
+  publicationYear Int
+  title           String
+  issues          Issue[]
+  createdAt       DateTime @default(now())
+
+  @@index([publicationYear])
+}
+
+model Issue {
+  id                 String    @id @default(uuid())
+  volumeId           String
+  issueNumber        Int
+  issueType          IssueType @default(REGULAR)
+  periodLabel        String
+  coverImageUrl      String?
+  submissionDeadline DateTime?
+  isCurrentIssue     Boolean   @default(false)
+  publishedAt        DateTime?
+  // Special issues / conferences only (NULL for regular issues). The banner
+  // image is stored in coverImageUrl.
+  slug               String?   @unique
+  title              String?
+  organizer          String?
+  eventDate          DateTime?
+  description        String?
+  volume             Volume    @relation(fields: [volumeId], references: [id], onDelete: Cascade)
+  articles           Article[]
+
+  @@unique([volumeId, issueNumber])
+  @@index([isCurrentIssue])
+  @@index([issueType])
+}
+
+model Article {
+  id              String          @id @default(uuid())
+  submissionId    String?         @unique
+  issueId         String
+  serialNumber    Int
+  paperId         String          @unique
+  registrationId  String?         @unique
+  title           String          @db.Text
+  slug            String          @unique
+  abstract        String          @db.Text
+  keywords        String[]
+  doi             String?         @unique
+  publishedPdfUrl String
+  pageRange       String?
+  viewCount          Int                 @default(0)
+  downloadCount      Int                 @default(0)
+  fundingStatement   String?             @db.Text
+  ethicsApproval     String?             @db.Text
+  conflictOfInterest String?             @db.Text
+  dataAvailability   String?             @db.Text
+  aiUseDisclosure    String?             @db.Text
+  publishedAt        DateTime            @default(now())
+  issue              Issue               @relation(fields: [issueId], references: [id], onDelete: Cascade)
+  authors            ArticleAuthor[]
+  versions           ArticleVersion[]
+  notices            ArticleNotice[]
+  certificates       CertificateRecord[]
+  doiDeposits        DoiDepositLog[]
+
+  @@index([issueId, serialNumber])
+  @@index([paperId])
+}
+
+model ArticleVersion {
+  id            String              @id @default(uuid())
+  articleId     String
+  versionNumber Int
+  versionLabel  ArticleVersionLabel @default(ORIGINAL)
+  pdfUrl        String
+  changeSummary String?             @db.Text
+  publishedAt   DateTime            @default(now())
+  article       Article             @relation(fields: [articleId], references: [id], onDelete: Cascade)
+
+  @@unique([articleId, versionNumber])
+  @@index([articleId, publishedAt])
+}
+
+model ArticleNotice {
+  id            String            @id @default(uuid())
+  articleId     String
+  noticeType    ArticleNoticeType
+  noticeTitle   String
+  noticeBody    String            @db.Text
+  effectiveDate DateTime          @default(now())
+  issuedById    String
+  createdAt     DateTime          @default(now())
+  article       Article           @relation(fields: [articleId], references: [id], onDelete: Cascade)
+  issuedBy      User              @relation(fields: [issuedById], references: [id])
+
+  @@index([articleId, effectiveDate])
+}
+
+model CertificateSequence {
+  year       Int @id
+  lastNumber Int @default(0)
+}
+
+model CertificateRecord {
+  id                String            @id @default(uuid())
+  certificateNumber String            @unique
+  certificateType   CertificateType
+  recipientName     String
+  recipientRole     String
+  institution       String
+  articleId         String?
+  userId            String?
+  status            CertificateStatus @default(ACTIVE)
+  revokedReason     String?           @db.Text
+  revokedAt         DateTime?
+  issuedAt          DateTime          @default(now())
+  article           Article?          @relation(fields: [articleId], references: [id], onDelete: SetNull)
+  user              User?             @relation(fields: [userId], references: [id], onDelete: SetNull)
+
+  @@index([certificateType, status])
+  @@index([articleId])
+}
+
+model ArticleAuthor {
+  id              String  @id @default(uuid())
+  articleId       String
+  authorOrder     Int
+  isCorresponding Boolean @default(false)
+  fullName        String
+  designation     String
+  institution     String
+  article         Article @relation(fields: [articleId], references: [id], onDelete: Cascade)
+
+  @@index([articleId, authorOrder])
+}
+
+model EditorialBoardMember {
+  id                String    @id @default(uuid())
+  fullName          String
+  boardRole         BoardRole
+  designation       String
+  institution       String
+  specialization    String?
+  orcidOrScholarUrl String?
+  photoUrl          String?
+  displayOrder      Int       @default(0)
+  isActive          Boolean   @default(true)
+  createdAt         DateTime  @default(now())
+
+  @@index([boardRole, displayOrder])
+}
+
+model EditorialApplication {
+  id                String            @id @default(uuid())
+  fullName          String
+  email             String
+  designation       String
+  institution       String
+  specialization    String
+  orcidOrScholarUrl String?
+  message           String            @db.Text
+  status            ApplicationStatus @default(PENDING)
+  assignedBoardRole String?
+  reviewedById      String?
+  reviewNotes       String?           @db.Text
+  reviewedAt        DateTime?
+  createdAt         DateTime          @default(now())
+  reviewedBy        User?             @relation(fields: [reviewedById], references: [id], onDelete: SetNull)
+
+  @@index([status, createdAt])
+}
+
+model BlogPost {
+  id             String     @id @default(uuid())
+  title          String     @db.Text
+  slug           String     @unique
+  excerpt        String     @db.Text
+  content        String     @db.Text
+  coverImageUrl  String?
+  authorName     String?
+  seoTitle       String?
+  seoDescription String?    @db.Text
+  status         BlogStatus @default(PUBLISHED)
+  publishedAt    DateTime   @default(now())
+  isPublished    Boolean    @default(true)
+  /// When status = SCHEDULED, the post goes live automatically at this instant.
+  scheduledAt    DateTime?
+  /// Optional downloadable PDF attached to the post.
+  pdfUrl         String?
+  pdfName        String?
+
+  @@index([isPublished, publishedAt])
+  @@index([status, scheduledAt])
+}
+
+enum EmailProvider {
+  RESEND
+  SMTP
+}
+
+enum EmailDeliveryStatus {
+  QUEUED
+  SENT
+  FAILED
+}
+
+model EmailLog {
+  id                String              @id @default(cuid())
+  recipient         String
+  subject           String
+  templateKey       String
+  provider          EmailProvider       @default(RESEND)
+  providerMessageId String?
+  status            EmailDeliveryStatus @default(QUEUED)
+  idempotencyKey    String              @unique
+  errorMessage      String?             @db.Text
+  createdAt         DateTime            @default(now())
+  sentAt            DateTime?
+  notifications     InAppNotification[]
+
+  @@index([status, createdAt])
+  @@index([templateKey])
+}
+
+model InAppNotification {
+  id            String                    @id @default(uuid())
+  recipientType NotificationRecipientType
+  authorUserId  String?
+  staffUserId   String?
+  title         String
+  message       String                    @db.Text
+  linkUrl       String?
+  isRead        Boolean                   @default(false)
+  emailLogId    String?
+  createdAt     DateTime                  @default(now())
+  authorUser    AuthorUser?               @relation("AuthorNotifications", fields: [authorUserId], references: [id], onDelete: Cascade)
+  staffUser     User?                     @relation("StaffNotifications", fields: [staffUserId], references: [id], onDelete: Cascade)
+  emailLog      EmailLog?                 @relation(fields: [emailLogId], references: [id], onDelete: SetNull)
+
+  @@index([recipientType, authorUserId, isRead, createdAt])
+  @@index([recipientType, staffUserId, isRead, createdAt])
+}
+
+model DoiDepositLog {
+  id               String           @id @default(uuid())
+  articleId        String
+  provider         DoiProvider
+  doi              String
+  depositStatus    DoiDepositStatus @default(EXPORTED_READY)
+  externalRecordId String?
+  responsePayload  Json?
+  depositedById    String
+  createdAt        DateTime         @default(now())
+  article          Article          @relation(fields: [articleId], references: [id], onDelete: Cascade)
+  depositedBy      User             @relation(fields: [depositedById], references: [id])
+
+  @@index([articleId, provider, createdAt])
+  @@index([depositStatus])
+}
+
+model AuthUser {
+  id            String        @id
+  name          String
+  email         String        @unique
+  emailVerified Boolean       @default(false)
+  image         String?
+  role          String        @default("AUTHOR")
+  portal        String        @default("author")
+  createdAt     DateTime      @default(now())
+  updatedAt     DateTime      @updatedAt
+  sessions      AuthSession[]
+  accounts      AuthAccount[]
+
+  @@map("auth_user")
+}
+
+model AuthSession {
+  id        String   @id
+  expiresAt DateTime
+  token     String   @unique
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  ipAddress String?
+  userAgent String?
+  userId    String
+  user      AuthUser @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+  @@map("auth_session")
+}
+
+model AuthAccount {
+  id                    String    @id
+  accountId             String
+  providerId            String
+  userId                String
+  user                  AuthUser  @relation(fields: [userId], references: [id], onDelete: Cascade)
+  accessToken           String?   @db.Text
+  refreshToken          String?   @db.Text
+  idToken               String?   @db.Text
+  accessTokenExpiresAt  DateTime?
+  refreshTokenExpiresAt DateTime?
+  scope                 String?
+  password              String?   @db.Text
+  createdAt             DateTime  @default(now())
+  updatedAt             DateTime  @updatedAt
+
+  @@index([userId])
+  @@map("auth_account")
+}
+
+model AuthVerification {
+  id         String    @id
+  identifier String
+  value      String    @db.Text
+  expiresAt  DateTime
+  createdAt  DateTime  @default(now())
+  updatedAt  DateTime  @updatedAt
+
+  @@index([identifier])
+  @@map("auth_verification")
+}

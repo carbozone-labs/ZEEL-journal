@@ -1,0 +1,310 @@
+@import url("https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700;900&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-merriweather: "Merriweather", Georgia, serif;
+  --font-jakarta: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-devanagari: "Noto Sans Devanagari", sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-surface text-slate-800 antialiased text-[16px] md:text-[17px] leading-[1.7];
+  }
+
+  :lang(hi),
+  :lang(mr),
+  .font-devanagari {
+    line-height: 1.7;
+  }
+
+  td,
+  th,
+  input,
+  select,
+  textarea {
+    @apply text-[15px];
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-serif text-navy;
+  }
+}
+
+/* Academic Ambient Mesh Background */
+.ambient-mesh-bg {
+  position: relative;
+  background-color: #f8fafc;
+  background-image:
+    radial-gradient(at 12% 10%, rgba(15, 41, 66, 0.08) 0px, transparent 48%),
+    radial-gradient(at 88% 18%, rgba(200, 138, 30, 0.1) 0px, transparent 45%),
+    radial-gradient(at 75% 78%, rgba(13, 122, 95, 0.1) 0px, transparent 50%),
+    radial-gradient(at 18% 85%, rgba(15, 41, 66, 0.06) 0px, transparent 45%);
+  background-attachment: fixed;
+  animation: ambientDrift 22s ease-in-out infinite alternate;
+}
+
+@keyframes ambientDrift {
+  0% {
+    background-position: 0% 0%;
+  }
+  100% {
+    background-position: 3% 4%;
+  }
+}
+
+/* Core Liquid Glass Surface */
+.liquid-glass {
+  background: rgba(255, 255, 255, 0.72);
+  backdrop-filter: blur(18px) saturate(180%);
+  -webkit-backdrop-filter: blur(18px) saturate(180%);
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  box-shadow:
+    inset 0 1px 1px rgba(255, 255, 255, 0.85),
+    inset 1px 0 1px rgba(255, 255, 255, 0.55),
+    0 10px 30px -10px rgba(15, 41, 66, 0.12),
+    0 2px 8px -2px rgba(15, 41, 66, 0.06);
+}
+
+/* Deep Navy Liquid Glass */
+.liquid-glass-dark {
+  background: rgba(15, 41, 66, 0.78);
+  backdrop-filter: blur(20px) saturate(180%);
+  -webkit-backdrop-filter: blur(20px) saturate(180%);
+  border-bottom: 1px solid rgba(200, 138, 30, 0.35);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.2),
+    inset 0 -1px 0 rgba(200, 138, 30, 0.25),
+    0 12px 32px -12px rgba(7, 21, 36, 0.45);
+}
+
+.liquid-glass-dark-scrolled {
+  background: rgba(15, 41, 66, 0.9);
+  backdrop-filter: blur(24px) saturate(200%);
+  -webkit-backdrop-filter: blur(24px) saturate(200%);
+}
+
+/* Interactive Liquid Glass Card with Specular Sheen */
+.liquid-glass-card {
+  position: relative;
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0.74);
+  backdrop-filter: blur(18px) saturate(180%);
+  -webkit-backdrop-filter: blur(18px) saturate(180%);
+  border: 1px solid rgba(255, 255, 255, 0.52);
+  box-shadow:
+    inset 0 1px 1px rgba(255, 255, 255, 0.85),
+    0 10px 28px -12px rgba(15, 41, 66, 0.14),
+    0 2px 6px -1px rgba(15, 41, 66, 0.06);
+  transition: all 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.liquid-glass-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    115deg,
+    transparent 20%,
+    rgba(255, 255, 255, 0.48) 45%,
+    rgba(200, 138, 30, 0.12) 52%,
+    transparent 72%
+  );
+  transform: translateX(-125%);
+  transition: transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+  pointer-events: none;
+  z-index: 1;
+}
+
+.liquid-glass-card:hover {
+  transform: translateY(-4px) scale(1.008);
+  border-color: rgba(200, 138, 30, 0.45);
+  box-shadow:
+    inset 0 1px 1px rgba(255, 255, 255, 0.92),
+    0 20px 38px -14px rgba(15, 41, 66, 0.2),
+    0 4px 12px -2px rgba(200, 138, 30, 0.12);
+}
+
+.liquid-glass-card:hover::before {
+  transform: translateX(125%);
+}
+
+/* Morphing Glass Pills & Tactile Buttons */
+.liquid-pill {
+  backdrop-filter: blur(10px) saturate(160%);
+  -webkit-backdrop-filter: blur(10px) saturate(160%);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.6),
+    0 2px 8px -2px rgba(15, 41, 66, 0.12);
+  transition: all 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.liquid-btn {
+  position: relative;
+  backdrop-filter: blur(12px) saturate(160%);
+  -webkit-backdrop-filter: blur(12px) saturate(160%);
+  box-shadow:
+    inset 0 1px 1px rgba(255, 255, 255, 0.35),
+    0 6px 18px -6px rgba(15, 41, 66, 0.28);
+  transition: all 0.32s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.liquid-btn:hover {
+  transform: translateY(-1px);
+  box-shadow:
+    inset 0 1px 1px rgba(255, 255, 255, 0.48),
+    0 10px 24px -6px rgba(13, 122, 95, 0.35);
+}
+
+.liquid-btn:active {
+  transform: scale(0.95);
+}
+
+/* Page & Step Transitions */
+@keyframes liquidPageIn {
+  0% {
+    opacity: 0;
+    filter: blur(6px);
+    transform: translateY(8px) scale(0.994);
+  }
+  100% {
+    opacity: 1;
+    filter: blur(0px);
+    transform: translateY(0) scale(1);
+  }
+}
+
+.animate-liquid-page-in {
+  animation: liquidPageIn 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes liquidStepIn {
+  0% {
+    opacity: 0;
+    filter: blur(4px);
+    transform: translateX(14px);
+  }
+  100% {
+    opacity: 1;
+    filter: blur(0px);
+    transform: translateX(0);
+  }
+}
+
+.liquid-step-enter {
+  animation: liquidStepIn 0.38s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ambient-mesh-bg,
+  .animate-liquid-page-in,
+  .liquid-step-enter {
+    animation: none;
+  }
+  .liquid-glass-card,
+  .liquid-glass-card::before,
+  .liquid-btn,
+  .liquid-pill {
+    transition: none;
+  }
+}
+
+/* ── Blog article body (HTML content rendered on /blogs/[slug]) ── */
+.blog-content {
+  font-size: 1rem;
+  line-height: 1.75;
+  color: #334155;
+}
+.blog-content > * + * {
+  margin-top: 1rem;
+}
+.blog-content h2 {
+  margin-top: 2rem;
+  padding-top: 0.25rem;
+  font-family: var(--font-merriweather);
+  font-size: 1.35rem;
+  line-height: 1.4;
+  font-weight: 700;
+  color: #0f2942;
+  border-bottom: 1px solid #d5e1ec;
+  padding-bottom: 0.4rem;
+}
+.blog-content h3 {
+  margin-top: 1.5rem;
+  font-family: var(--font-merriweather);
+  font-size: 1.1rem;
+  line-height: 1.45;
+  font-weight: 700;
+  color: #173c5e;
+}
+.blog-content ul,
+.blog-content ol {
+  padding-left: 1.5rem;
+}
+.blog-content ul {
+  list-style: disc;
+}
+.blog-content ol {
+  list-style: decimal;
+}
+.blog-content li {
+  margin-top: 0.35rem;
+}
+.blog-content li::marker {
+  color: #c88a1e;
+}
+.blog-content strong {
+  color: #0f2942;
+  font-weight: 700;
+}
+.blog-content blockquote {
+  border-left: 4px solid #c88a1e;
+  background: rgba(251, 245, 232, 0.7);
+  padding: 0.75rem 1rem;
+  border-radius: 0 0.5rem 0.5rem 0;
+  color: #173c5e;
+  font-style: italic;
+}
+.blog-content blockquote strong {
+  font-style: normal;
+}
+.blog-content a {
+  color: #0d7a5f;
+  text-decoration: underline;
+}
+.blog-content .blog-figure-caption {
+  margin-top: -0.25rem;
+  font-size: 0.8rem;
+  line-height: 1.5;
+  font-style: italic;
+  color: #64748b;
+  text-align: center;
+}
+.blog-content img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 0.75rem;
+}
+
+/* ── Header dropdown panels (About / Publication) ──
+   Must be fully opaque: the header itself uses backdrop-filter, and nested
+   translucent glass lets the page content show through the menu text. */
+.nav-dropdown-panel {
+  background: #ffffff;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+  border: 1px solid #d5e1ec;
+  box-shadow:
+    0 18px 40px -12px rgba(7, 21, 36, 0.35),
+    0 4px 12px -2px rgba(7, 21, 36, 0.12);
+}

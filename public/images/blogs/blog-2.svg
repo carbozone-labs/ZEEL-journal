@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="t d">
+<title id="t">How to Publish in a Peer-Reviewed Journal</title>
+<desc id="d">Zeel Journal blog banner, article 02</desc>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0F2942"/><stop offset="1" stop-color="#0B1F33"/></linearGradient>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#FFFFFF" stroke-opacity="0.05" stroke-width="1"/></pattern>
+</defs>
+<rect width="1200" height="630" fill="url(#bg)"/>
+<rect width="1200" height="630" fill="url(#grid)"/>
+<circle cx="1010" cy="315" r="250" fill="#173C5E" opacity="0.55"/>
+<circle cx="1010" cy="315" r="205" fill="none" stroke="#C88A1E" stroke-opacity="0.55" stroke-width="2"/>
+<rect x="0" y="0" width="14" height="630" fill="#C88A1E"/>
+<text x="80" y="110" font-family="'Plus Jakarta Sans', Arial, Helvetica, sans-serif" font-size="22" font-weight="700" letter-spacing="4" fill="#C88A1E">Zeel Journal BLOG  •  ARTICLE 02</text>
+<rect x="80" y="132" width="90" height="4" fill="#C88A1E"/>
+<text x="80" y="260" font-family="Merriweather, Georgia, 'Times New Roman', serif" font-size="52" font-weight="700" fill="#FFFFFF"><tspan x="80" dy="0">How to Publish in a</tspan><tspan x="80" dy="62">Peer-Reviewed Journal</tspan></text>
+<text x="80" y="420" font-family="'Plus Jakarta Sans', Arial, Helvetica, sans-serif" font-size="28" fill="#F6E8C8">A Complete Guide for Researchers</text>
+<line x1="80" y1="520" x2="640" y2="520" stroke="#FFFFFF" stroke-opacity="0.25"/>
+<text x="80" y="560" font-family="Merriweather, Georgia, serif" font-size="22" font-weight="700" fill="#FFFFFF">Zeel Multidisciplinary Research Journal</text>
+<text x="80" y="591" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="18" fill="#B8C7D6">Open-Access  •  Peer-Reviewed  •  Multidisciplinary</text>
+<g transform="translate(830 135)">
+<rect x="40" y="70" width="150" height="200" rx="10" fill="#FFFFFF" opacity="0.55"/>
+<rect x="70" y="45" width="150" height="200" rx="10" fill="#FFFFFF" opacity="0.78"/>
+<rect x="100" y="25" width="150" height="200" rx="10" fill="#FFFFFF"/>
+<rect x="122" y="55" width="90" height="10" rx="5" fill="#0F2942"/>
+<rect x="122" y="80" width="106" height="6" rx="3" fill="#B8C7D6"/>
+<rect x="122" y="98" width="106" height="6" rx="3" fill="#B8C7D6"/>
+<rect x="122" y="116" width="80" height="6" rx="3" fill="#B8C7D6"/>
+<circle cx="245" cy="235" r="62" fill="#0D7A5F" stroke="#FFFFFF" stroke-width="8"/>
+<path d="M215 237 l22 22 l40 -46" fill="none" stroke="#FFFFFF" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/></g>
+</svg>

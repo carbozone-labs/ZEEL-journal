@@ -1,0 +1,16 @@
+/node_modules
+/.next/
+/.next-web/
+/.next-admin/
+/out/
+*.tsbuildinfo
+.env
+.env.*
+!.env.example
+/uploads/
+/backups/
+*.dump
+*.sha256
+*.log
+.DS_Store
+Thumbs.db

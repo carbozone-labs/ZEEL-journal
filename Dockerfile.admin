@@ -1,0 +1,54 @@
+# Admin panel  ->  https://admin.bjddjournal.org   (APP_MODE=admin, port 3001)
+#
+#   docker build -f Dockerfile.admin -t bjdd-admin \
+#     --build-arg NEXT_PUBLIC_SITE_URL=https://bjddjournal.org .
+#
+# NEXT_PUBLIC_SITE_URL here is only used for the "View Public Website" and
+# public-article links inside the admin UI.
+FROM node:20-alpine AS base
+
+FROM base AS deps
+RUN apk add --no-cache libc6-compat openssl
+WORKDIR /app
+COPY package.json package-lock.json* ./
+RUN npm ci
+
+FROM base AS builder
+RUN apk add --no-cache libc6-compat openssl
+WORKDIR /app
+COPY --from=deps /app/node_modules ./node_modules
+COPY . .
+ARG NEXT_PUBLIC_SITE_URL=https://bjddjournal.org
+ENV NEXT_PUBLIC_SITE_URL=$NEXT_PUBLIC_SITE_URL \
+    APP_MODE=admin \
+    NEXT_TELEMETRY_DISABLED=1
+# Strip every public page/API from this image's build.
+RUN node scripts/prune-for-mode.mjs admin
+RUN npx prisma generate --schema=database/schema.prisma
+RUN npm run build:admin
+
+FROM base AS runner
+RUN apk add --no-cache libc6-compat openssl
+WORKDIR /app
+ENV NODE_ENV=production \
+    NEXT_TELEMETRY_DISABLED=1 \
+    APP_MODE=admin \
+    PORT=3001 \
+    HOSTNAME=0.0.0.0 \
+    INTERNAL_APP_URL=http://127.0.0.1:3001
+
+RUN addgroup --system --gid 1001 nodejs && adduser --system --uid 1001 nextjs
+
+# Deliberately NO `public/` copy: the admin service serves no public assets
+# (images, published PDFs, author forms all live on the public service).
+COPY --from=builder --chown=nextjs:nodejs /app/.next-admin/standalone ./
+COPY --from=builder --chown=nextjs:nodejs /app/.next-admin/static ./.next-admin/static
+COPY --from=builder /app/database ./database
+
+USER nextjs
+EXPOSE 3001
+
+HEALTHCHECK --interval=30s --timeout=5s --start-period=20s --retries=3 \
+  CMD node -e "fetch('http://127.0.0.1:3001/api/health').then((r)=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"
+
+CMD ["node", "server.js"]

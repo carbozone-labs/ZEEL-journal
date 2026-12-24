@@ -1,0 +1,310 @@
+{
+ "BJDD-2026-00082": {
+  "abstract": "Protective coatings are the first line of defence against corrosion on naval, aerospace and land defence platforms, yet their condition is still judged largely by human visual inspection, which is subjective, difficult to audit and hard to scale across a fleet. Recent deep-learning studies automate corrosion and coating-defect detection, but the systems reviewed here mostly return generic labels such as ³rust´ rather than the graded severity ratings that quality systems expect under ISO 4628, SSPC-VIS and AMPP/NACE practice. This paper reviews ten works published between 2018 and 2025, covering supervised CNNs, post-hoc explainability, few-shot learning, edge prognostics and acoustic-emission classification, and compares them in a year-wise survey matrix. The matrix exposes four gaps: no standards-referenced severity grading, data scarcity in defence archives, little multi-modal fusion, and security constraints that rule out centralised training. In response, we formalise a defect taxonomy mapped to the three standards families, propose a severity-scoring formulation based on extent, density and trend, and outline a five-module conceptual framework that combines multi-modal fusion, few-shot learning, standards mapping, clause-linked explanation and federated edge deployment. The framework is not implemented or evaluated here; a protocol for its evaluation is proposed as future work.",
+  "keywords": [
+   "Coating defect detection",
+   "Defence platforms",
+   "ISO 4628",
+   "SSPC-VIS",
+   "Explainable AI",
+   "Few-shot learning",
+   "Federated learning",
+   "Multi-modal fusion",
+   "Literature survey"
+  ],
+  "status": "verified: backup text is a prefix of PDF abstract"
+ },
+ "BJDD-2026-00083": {
+  "abstract": "Classrooms that rely on a single, general-purpose AI tool to support students with disabilities tend to cover very little of what those students actually need, because such tools are built for one input or output channel and cannot adjust a lesson in response to how a specific learner is doing. This paper reviews fourteen recent studies (2021-2026) spanning three research strands that bear on this problem: multi-agent AI systems for teaching, disability-focused assistive and agentic AI, and Trust, Risk and Security Management (TRiSM) for agentic systems. The review shows that coordinated multi-agent teaching platforms exist but are evaluated on mainstream learners; disability-focused agentic systems exist but target daily-living routines rather than classroom teaching; and governance frameworks for agentic AI exist but have not been adapted to education or to disability-linked learner data. Building on this gap, we propose a conceptual four-agent framework, comprising a Learning Agent, a Teaching Agent, an Accessibility Agent and a Privacy & Security Agent, that reads a learner's needs from speech, gesture and gaze, adapts the lesson and its presentation in real time, and governs sensitive disability data throughout. We describe the agents' responsibilities, the data flow between them, applicable governance controls, and an evaluation plan. The contribution is a literature-grounded design and research agenda rather than an implemented or empirically validated system.",
+  "keywords": [
+   "multi-agent systems",
+   "large language models",
+   "inclusive education",
+   "assistive technology",
+   "accessibility",
+   "agentic AI",
+   "AI TRiSM",
+   "privacy"
+  ],
+  "status": "verified: backup text is a prefix of PDF abstract"
+ },
+ "BJDD-2026-00088": {
+  "abstract": "Most public toilets are cleaned on a timetable. Nobody counts how many people actually used them, nobody notices the water tank running low until it is empty, and the air inside can turn hot and damp for hours without anyone knowing. We built a small prototype to see how much of this can be handled with cheap hardware. An ESP32 reads two infrared sensors across the doorway, an ultrasonic ranger above the tank, a flow sensor on the supply line and a DHT11. A relay board runs a pump when the tank is low and a fan when the climate drifts out of range. Readings go over Wi-Fi to a Supabase table, and a browser dashboard shows several locations along with a rough hygiene score. The hardware sits in a cardboard cubicle; the same logic was also run in the Wokwi simulator, and timestamped rows were seen arriving in the cloud table. The hygiene score comes from fixed rules. A Random Forest classifier is described as a BJDD-2026-00088 | BODHIVRUKSHA JOURNAL OF DIVERSE DISCIPLINE | www.bjddjournal.org | 28 )] solume OI fssue R EpeptemerJlctoer OMOSF (Special Issue 1) ISSN: 3139-1486 (Online) later step, but none has been trained, and we report no accuracy figure for it. Throughout, we try to be clear about what each of these inexpensive sensors can and cannot tell us.",
+  "keywords": [
+   "AIoT",
+   "ESP32",
+   "smart toilet",
+   "sanitation monitoring",
+   "water management",
+   "Supabase",
+   "smart city",
+   "Random Forest"
+  ],
+  "status": "verified: backup text is a prefix of PDF abstract"
+ },
+ "BJDD-2026-00092": {
+  "abstract": "Depression is a major mental-health condition that affects emotion, behaviour, communication and daily functioning, and its early identification remains a significant challenge for both clinicians and researchers. Conventional assessment relies mainly on clinical interviews and self-report instruments such as the PHQ and BDI, which are subjective and dependent on the willingness and ability of an individual to accurately report symptoms. Advances in Generative Artificial Intelligence GenAI , deep learning and multimodal data fusion have opened new possibilities for analysing text, audio, video and behavioural signals together to support early depression-risk detection. This paper presents a structured review of recent literature on multimodal and Generative-AI-based approaches for depression detection, tracing the progression from traditional machine-learning techniques to deep-learning, transformer-based and generative architectures. Eight representative studies are analysed and compared in terms of methodology, key findings and limitations. Based on this synthesis, key research gaps are identified, including limited integration of GenAI with rich multimodal information, scarcity of large and diverse real-world datasets, generalization difficulties, GenAI reliability concerns and privacy and ethical issues associated with sensitive mentalhealth data. A conceptual multimodal GenAI framework that combines text, audio, video and behavioural indicators while addressing reliability, privacy and explainability is subsequently outlined as a direction for future work.",
+  "keywords": [
+   "Generative AI",
+   "Multimodal Data Fusion",
+   "Depression Detection",
+   "Mental-Health Informatics",
+   "Large Language Models",
+   "Deep Learning",
+   "Transformer Networks"
+  ],
+  "status": "verified: backup text is a prefix of PDF abstract"
+ },
+ "BJDD-2026-00095": {
+  "abstract": "Obstructive sleep apnea (OSA) is largely underdiagnosed due to the reference test, overnight polysomnography (PSG) requiring a sleep laboratory and trained staff. Because loud, habitual snoring is among the first outward signs of OSA, a number of recent studies ask whether deep learning can turn snoring audio and low-cost physiological signals into an early warning outside the clinic. This paper reviews seven recent studies and several supporting works for that question, including CNN, attentionbased CNN–BiLSTM, ResNet with audio spectrogram transformers, and end-to-end PSG models.. We compare them by method, reported findings and stated limitations, outline the common processing pipeline and discuss privacy and ethical concerns. Deep models show promise for screening, but practical use is limited by small datasets, class imbalance, heavy computation, weak explainability and little validation in home settings. In summary, we summarize the design requirements for a lightweight, explainable apnea risk system deployable in the home.",
+  "keywords": [
+   "obstructive sleep apnea",
+   "snoring detection",
+   "deep learning",
+   "polysomnography",
+   "spectrogram",
+   "explainable AI",
+   "wearable sensing"
+  ],
+  "status": "verified: backup text is a prefix of PDF abstract"
+ },
+ "BJDD-2026-00089": {
+  "abstract": "During their training, Large Language Models (LLMs) learn their knowledge in the form of parameters. As a result, LLMs can be prone to hallucination (generation of misinformation) and have outdated information. They are also limited in terms of what they can understand and how well they can operate. RetrievalAugmented Generation (RAG) is a proposed solution that aims to address these limitations. RAG includes an additional text generator that can query an external knowledge base to access and include up-to-date information in the model’s generated response. The paper includes 15 citations and covers the theory behind RAG. The authors have not designed or developed any new system, and they have not achieved any gains in system performance. Instead, they provide the definition and design of RAG and discuss the technologies associated with RAG including dense passage retrieval, retrieval-augmented pre-training, and decoding using a fused generator. The authors address the various methods for retrieval and context integration and assess the potential for RAG in the legal and medical domains, along with various design decisions. Finally, they list open issues and research directions. They conclude that retrieval methods have enabled better system performance in knowledge-based tasks; however, retrieval methods alone are not able to completely eliminate hallucination in system outputs. The identified issues have existing solutions such as multi-hop reasoning, selecting answers based on evidential documents, latency and trade-offs of system coverage and breadth, and adapting to a target domain. Nevertheless, there are still research problems that need to be addressed.",
+  "keywords": [
+   "Retrieval-Augmented Generation",
+   "Large Language Models",
+   "Natural Language Processing",
+   "Dense Passage Retrieval",
+   "Fusion-in-Decoder",
+   "Hallucination Mitigation",
+   "Knowledge-Intensive NLP"
+  ],
+  "status": "verified: backup text is a prefix of PDF abstract"
+ },
+ "BJDD-2026-00094": {
+  "abstract": "Software project planning involves defining the scope, requirements, stakeholders’ roles, task dependencies, duration of each task and potential risks. For the most part, these activities are carried out manually and highly depend on the experience of project managers. Fuzzy requirements, incorrect estimations and dependency issues can make a project fall behind schedule and decrease the quality of delivery. Generative AI, in particular, Large Language Models (LLMs), can solve this problem by analyzing a project’s textual description, extracting requirements, proposing the architecture, decomposing the work into tasks and producing the planning documentation. However, LLMs can produce false statements, wrong estimates and contradictions and thus the need for manual oversight is still necessary. The paper describes a framework that involves the generation of planning data by LLMs and the validation of the result. A validation layer evaluates the completeness of requirement coverage, rationality of dependencies and feasibility of schedule before the output is shown to the project manager. Ten selected papers are discussed, the comparison of the existing approaches, research gaps and several metrics are presented.",
+  "keywords": [
+   "Generative AI",
+   "Large Language Models",
+   "Software Project Planning",
+   "Task Decomposition",
+   "Effort Estimation",
+   "Risk Analysis",
+   "Project Scheduling"
+  ],
+  "status": "verified: backup text is a prefix of PDF abstract"
+ },
+ "BJDD-2026-00091": {
+  "abstract": "Facial recognition technology has become an important component of modern computer vision systems and is widely used for authentication, surveillance, access control, social media applications, and identity verification. However, the increasing use of automated facial recognition creates significant privacy risks when facial images are collected, processed, or shared without adequate user consent. Existing facial privacy protection approaches include adversarial perturbations, image transformations, semantic manipulation, personalised masks, adversarial makeup, and diffusion-based techniques. Although these methods can reduce the effectiveness of facial recognition, they may suffer from limitations related to image quality, transformation robustness, recognition model dependence, computational cost, and generalisation. This paper presents a conceptual adaptive hybrid framework for protecting facial images against unauthorised face recognition. The proposed framework combines semantic perturbation, adaptive pixellevel noise, and adaptive image filtering. The approach first analyses the facial image and its important features, then applies semantic-level modifications followed by content-aware pixel perturbation and image filtering. The objective is to reduce the recognizability of the protected image while maintaining acceptable visual quality. The paper reviews existing facial privacy protection approaches, identifies their limitations, and discusses an integrated framework that can adapt protection according to image characteristics and recognition threats. The proposed framework is intended as a conceptual research direction for privacypreserving computer vision and does not claim a completed implementation or experimental accuracy result.",
+  "keywords": [
+   "Adversarial Machine Learning",
+   "Adaptive Image Filtering",
+   "Artificial Intelligence",
+   "Computer Vision",
+   "Deep Learning",
+   "Diffusion Models",
+   "Facial Privacy Protection",
+   "Facial Recognition",
+   "Image Processing",
+   "Privacy-Preserving AI",
+   "Semantic Perturbation"
+  ],
+  "status": "verified: backup text is a prefix of PDF abstract"
+ },
+ "BJDD-2026-00106": {
+  "abstract": "The grading of fruits and vegetables is mostly dependent on subjective visual inspection techniques that require labor. Computers and advanced machine learning systems can help to invent non-destructive tools for quality evaluation of fruits and vegetables based on color, size, shape, texture, ripeness, freshness, and surface damage based on computer vision methods. The paper is presenting reviews of methods used for fruit and vegetable grading, including convolutional neural networks, transfer learning, object detection systems, vision transformers, hyperspectral and multimodal vision techniques, and few-shot learning approaches. The review focuses on grading effectiveness, computation complexity, data variety, and algorithms reliability, and it shows that although many studies report the accuracy level higher than 99% while working with particular datasets, most studies used private datasets, making the comparison of results between various studies impossible. In this regard, the paper addresses the issue of a gap between benchmarks and real-life deployment and proposes a framework based on the grading process that includes a confidence lock mechanism for uncertain predictions and a reliable protocol for testing and benchmarking performances of the algorithms This paper lacks any experimental data as the proposed framework and procedures are designed for future assessment.",
+  "keywords": [
+   "Computer vision",
+   "deep learning",
+   "edge AI",
+   "explainable AI",
+   "fruit quality classification",
+   "hyperspectral imaging",
+   "transfer learning",
+   "vision transformer"
+  ],
+  "status": "verified: backup text is a prefix of PDF abstract"
+ },
+ "BJDD-2026-00108": {
+  "abstract": "Dead spacecraft and burnt-out rocket bodies and the pieces of spacecraft and rocket that fragments from old spacecraft collisions make are getting more and more crowded in orbit around the planet. The smallest and faintest of these objects is hard to detect with surveys based on radar or the classical pipelines of telescopes. In this article, we will explore how the current state of the art neural-network vision technologies could be leveraged to address that challenge and outline a five-stage processing flow: Calibration, simulated-data augmentation, multi-scale feature learning, frame-to-frame detection and tracking. The recall, false alarms, etc. and computing cost test plans are also described. The chain is a proposal and hasn’t been tested experimentally, as there is no common set of annotated real debris images.",
+  "keywords": [
+   "Orbital debris",
+   "neural networks",
+   "small-object detection",
+   "simulated imagery",
+   "space situational awareness"
+  ],
+  "status": "backup abstract was the author list; taken from PDF (unverifiable against backup)"
+ },
+ "BJDD-2026-00120": {
+  "abstract": "Cloned voices are now cheap to make and easy to misuse in phone scams that imitate a relative or a colleague. This review paper examines what the research literature offers for defending ordinary users against such calls and uses it to propose Voice-Clone Guardian, a mobile application that runs entirely on the phone. The application combines two checks that are usually studied separately: an anti-spoofing model that looks for signs of synthetic speech, and a speaker-verification model that compares the voice with a profile enrolled for a family member. The paper reviews benchmark, model and survey studies, justifies the choice of a lightweight graph-attention countermeasure AASIST-L class and an ECAPA-TDNN speaker encoder, and describes the audio front-end, enrolment procedure, scoring pipeline and decision rules, with a diagram for each. The literature also shows clear limits: detectors trained on benchmark data degrade sharply on real-world audio, short clips give weak evidence, and mobile operating systems block direct access to call audio. The work is at the review and design stage; no prototype has been built and no performance figures are claimed for the proposed system. An evaluation plan is given for the next phase.",
+  "keywords": [
+   "anti-spoofing",
+   "voice cloning",
+   "speaker verification",
+   "on-device AI",
+   "audio deepfake detection",
+   "mobile security",
+   "privacy"
+  ],
+  "status": "verified: backup text is a prefix of PDF abstract"
+ },
+ "BJDD-2026-00113": {
+  "abstract": "Generative AI assistants are now being used for work purposes, often beyond the view of enterprise IT, security, and compliance functions, creating a shadowy14 area where data usage is difficult to track and responsibility hard to establish. By analyzing six different papers mentioned in the seminar synopsis together with related standards and explainability literature, this study identifies gaps in research on detection, classification of risk, and governance response. It proposes a conceptual six-step framework Monitoring and Discovery, Context Collection, Risk Assessment, Explainability, Governance Decision, and Continuous Monitoring which aims to turn authorized monitoring signals into context-enriched events scored using a transparent if formula with hard-rule floors and an uncertainty band, fully traceable reason codes, and proportionate response options including a specific ³indeterminate´ category. The study is based on conceptual design informed by a reference-driven literature review: no algorithms, datasets, or experiments have been implemented, and all weights, thresholds, and scenarios are purely illustrative. An evaluation plan is suggested, covering thematic areas of detection adequacy, classification coherence, explanation value, latency, privacy, and ablation analysis. The framework is intended to provide decisionmakers with the needed context for responsible Shadow AI governance; its effectiveness still needs to be proven in practice.",
+  "keywords": [
+   "Shadow AI",
+   "Enterprise Cybersecurity",
+   "AI Governance",
+   "Explainable Artificial Intelligence",
+   "Risk Assessment",
+   "Security Monitoring",
+   "Policy Enforcement"
+  ],
+  "status": "verified: backup text is a prefix of PDF abstract"
+ },
+ "BJDD-IET2026-1015": {
+  "abstract": "The 1991 economic reforms marked a critical departure from India's post-independence centralized planning model, which had fostered an expansive public sector but eventually led to stagflation and a severe balance-of-payments crisis by the close of the 1980s. This policy pivot catalyzed a macro-structural shift from an agrarian-dominant framework toward a service-oriented economy. Grounded in Colin Clark’s theory of sectoral transformation, this study empirically evaluates the evolution of India's national income and labor allocation between 2010 and 2025. The findings reveal a pronounced structural asymmetry: while the agricultural sector's contribution to national output contracted from 18.6% in 2010 to 15.4% in 2025, its labor dependency remains disproportionately high at 38.0%. Conversely, the tertiary sector accounts for 58.9% of national income while engaging 36.0% of the workforce. This mismatch highlights persistent income inequalities, rural underemployment, and systemic bottlenecks that constrain sustainable macroeconomic development.",
+  "keywords": [
+   "Indian Economy",
+   "Agricultural Sector",
+   "Colin Clark Theory",
+   "Structural Transformation",
+   "Sustainable Development",
+   "Labor Allocation",
+   "Industrialization"
+  ],
+  "status": "verified: backup text is a prefix of PDF abstract"
+ },
+ "BJDD-IET2026-1027": {
+  "abstract": "The impact of the pandemic of coronavirus (COVID-19) has resulted in an unprecedented disruption of the global economy. Developing countries like India experienced increased unemployment and a growing disparity of income levels and poverty. To overcome this problem, the Indian Government has implemented numerous financial measures to help bring the economy back on track. The aim of this research paper is to examine the effectiveness of government schemes such as Mahatma Gandhi National Rural Employment Guarantee Act (MGNREGA), Deendayal Antyodaya Yojana-National Rural Livelihoods Mission (DAYNRLM) and Pradhan Mantri Garib Kalyan Anna Yojana (PMGKAY). This research will look into whether these schemes have been successful in alleviating poverty and creating jobs in the post-pandemic period. Secondary data has been used from official government sources and economic reports to analyse how these schemes have helped create an economic recovery through social protection schemes and livelihood schemes.",
+  "keywords": [
+   "Inclusive Growth",
+   "Post-Pandemic Recovery",
+   "Poverty Alleviation",
+   "Employment Generation",
+   "Government Schemes"
+  ],
+  "status": "verified: backup text is a prefix of PDF abstract"
+ },
+ "BJDD-IET2026-1058": {
+  "abstract": "Women entrepreneurship plays an important role in inclusive economic development, employment generation, income creation and social empowerment. Vidarbha has considerable scope for women-led enterprises in retail trade, food processing, agriculture-related activities, handicrafts, services, small manufacturing and digital commerce. However, women entrepreneurs continue to face challenges related to finance, marketing, technology, business skills, family responsibilities and access to institutional support. This study focus mainly on the major challenges and opportunities faced by women entrepreneurs in Vidarbha and their contribution to regional economic development. The study follows a descriptive and analytical research design. Primary data from 100 women entrepreneurs are used. Frequency, percentage and Pearson's Chi-square test of independence are applied. The chi-square analysis result shows a significant association between demographic characteristics, perception of entrepreneurial opportunities, challenges faced by them.",
+  "keywords": [
+   "Women Entrepreneurship",
+   "Vidarbha",
+   "Women Entrepreneurs",
+   "Challenges",
+   "Opportunities",
+   "Financial Access",
+   "Digital Entrepreneurship",
+   "Regional Economic Development"
+  ],
+  "status": "verified: backup text is a prefix of PDF abstract"
+ },
+ "BJDD-IET2026-1080": {
+  "abstract": "Blue economy provides significant opportunities for economic development through the responsible utilisation of aquatic resources, marine-related industries, tourism, fisheries and associated economic activities. Alappuzha district in Kerala possesses considerable potential for Blue Economy development due to its backwaters, fishing communities, coir industry, aquatic resources and tourism-based enterprises. However, the sustainable utilisation of these resources requires innovative business models, entrepreneurial initiatives, employment opportunities and effective environmental management. In this context, student entrepreneurship can play an important role in connecting academic knowledge, technological innovation and local economic needs. This paper tries to examine the potential role of student entrepreneurs in promoting innovation, employment generation and sustainable development within Alappuzha’s Blue Economy. It identifies entrepreneurial education, institutional support, access to finance, technological capabilities and community collaboration as key enabling factors. The paper proposes a conceptual framework linking these factors to student entrepreneurial activity and, subsequently, to economic, social and environmental sustainability. Potential entrepreneurial opportunities include sustainable fisheries, aquaculture, eco-tourism, coir-based innovation, fish-waste utilisation, digital marketing of local products and pollution-reduction solutions. The paper argues that higher education institutions can serve as important facilitators by promoting interdisciplinary learning, incubation, mentoring and partnerships with local communities and industries. The proposed framework provides a foundation for future empirical research and policy initiatives aimed at strengthening student entrepreneurship and sustainable Blue Economy development in Alappuzha.",
+  "keywords": [
+   "Student Entrepreneurship",
+   "Blue Economy",
+   "Sustainable Development",
+   "Innovation",
+   "Employment Generation",
+   "Alappuzha"
+  ],
+  "status": "verified: backup text is a prefix of PDF abstract"
+ },
+ "BJDD-IET2026-1025": {
+  "abstract": "Children’s literature and young adult fiction have an important place in the development of literature and society. These forms of writing entertain young readers, but they also help them understand human relationships, social values, cultural traditions, and the problems of everyday life. Children’s literature has developed from stories meant to teach moral lessons into a wide range of books that include fantasy, adventure, poetry, picture books, and realistic fiction. Young adult fiction has also grown as a separate area of writing, dealing with the experiences and concerns of teenagers. This paper examines the development of children's literature and young adult fiction, their major themes, and their cultural impact. It discusses selected works by authors such as Lewis Carroll, Louisa May Alcott, Roald Dahl, S. E. Hinton, J. K. Rowling, and Suzanne Collins. It also considers the importance of Indian stories and cultural traditions in literature for young readers. The paper argues that these literary forms do more than provide entertainment. They help young readers understand themselves, develop empathy, question social practices, and learn about cultures different from their own. At the same time, the paper recognises that the representation of children and teenagers in literature changes according to historical and social conditions.",
+  "keywords": [
+   "Children's literature",
+   "young adult fiction",
+   "childhood",
+   "adolescence",
+   "identity",
+   "cultural representation",
+   "social values"
+  ],
+  "status": "verified: backup text is a prefix of PDF abstract"
+ },
+ "BJDD-IET2026-1090": {
+  "abstract": "Vidarbha is an important geographical and economic region of Maharashtra, India. The Vidarbha has 11 districts, Nagpur and Amravati are two revenue divisions. Vidarbha has considerable natural resources, potential farming, good ecological conditions & healthy forest, with different mineral deposits, and opportunities for industrial progress. This region has agriculture, mainly cotton, soybean, paddy, famous oranges, and other agriculture crops, which plays a significant role in the Vidarbha’s economy. This region mainly focusses on Mining, generating power, manufacturing (steel, minerals, automotives textiles, energy, etc.), foreign trade, transportation, and these services also contribute to Vidarbha’s economic growth. Despite having these advantages, Vidarbha region faces many developmental and economical challenges, that includes agricultural suffering, poor irrigation in many area, the up & down prices in agricultural, with very limited amount of local value addition and rising unemployment in different sectors, different infrastructure growth in rural and urban region, also it has disparities in rural areas and urban areas, so we will be studying above problems & challenges. This paper tries to study the economic structure, development and growth of Vidarbha region, also tries to find what are the opportunities in this region has, what are the challenges that keeping economic growth down. Also, we will suggest some strategies and suggestions for sustainable and overall regional development in Vidarbha. This paper is based on only secondary data with descriptive method. For data collection I have taken Indian and Vidarbha government’s reports, different economic surveys of Vidarbha, and other relevant published journals, thesis, & other literature regarding this subject. This research paper talks about agriculture strengthening, promoting and uplifting different agro-based industries and its sectors, improving infrastructure in all sectors, developing human capital, and making sure that effective implementation of regional development in Vidarbha policies can contribute to balanced economic growth.",
+  "keywords": [
+   "Vidarbha Agriculture",
+   "Regional and Sustainable Development",
+   "Industrialization & Sectoral Growth",
+   "Vidarbha’s Development",
+   "Vidarbha’s Economy"
+  ],
+  "status": "verified: backup text is a prefix of PDF abstract"
+ },
+ "BJDD-IET2026-1001": {
+  "abstract": "The inclusion of women in policing has increased the ability to address crimes and issues affecting women and children however creates work-life balance issues within police organisations. This exploratory research looks at how women in policing experience work-life balance issues within Yavatmal District Police. This includes looking at how they feel their working hours, night shifts, time off, supervisor support, physical tiredness, family events, gender friendly facilities, long bandobast shifts and childcare after maternity. Primary data has been collected by the researcher directly from women in policing. A population of 559 women were identified. A sample of 300 women were surveyed (this is 53.67% of the total population). This includes Police Constable, Head Constable, Assistant Sub-Inspector, Police SubInspector, Assistant Police Inspector and Police Inspector. As there is no frequency data for each individual theme per respondent this paper will not include any artificial percentages. The themes were identified using thematic analysis and compared to research from published sources on women in policing in India and Maharashtra. The research shows that there are multiple factors that cause women in policing to suffer from work-life balance issues. This includes unpredictable working hours, lack of control over time off, night shifts, tiredness, family care and lack of gender friendly facilities. There was also identification of a gap between policy and practice. Overall work-life balance can be improved by having shorter or rationalised working hours. Also having predictable schedules, time off, adequate facilities for toileting and rest, good supervisor support, bandobast planning and childcare/return to work support.",
+  "keywords": null,
+  "status": "verified: backup text is a prefix of PDF abstract"
+ },
+ "BJDD-IET2026-1008": {
+  "abstract": "This paper examines the economic role of Jalyukt Shivar Abhiyan in Jalgaon district within the policy period 2014–2024. It uses documentary analysis of government reports, district administrative statements, agricultural credit records and published research. The assessment distinguishes programme expenditure and physical works from changes in farm profitability and benefit distribution. District reporting documents substantial investment, while landholding data reveal the importance of small and marginal farmers. Agricultural credit increased during the available observation period, but this cannot establish programme impact. Groundwater resource classifications further indicate that agricultural expansion must respect local resource constraints. The analysis identifies complementary finance, equitable irrigation access, asset maintenance and water productivity as conditions for converting conservation investment into durable economic benefits. Available evidence supports a role for the programme in agricultural development, but does not establish its causal effects on income, employment or inclusion. Stronger evaluation requires matched village data and consistent farm cost accounts.",
+  "keywords": [
+   "Jalyukt Shivar Abhiyan",
+   "Jalgaon district",
+   "Agricultural development",
+   "Inclusive growth",
+   "Sustainable development",
+   "Public investment",
+   "Agricultural credit",
+   "Water productivity",
+   "Farm profitability",
+   "Resource economics"
+  ],
+  "status": "backup abstract was the author list; taken from PDF (unverifiable against backup)"
+ },
+ "BJDD-IET2026-1010": {
+  "abstract": "Vidarbha is a unique example of regional economic development. Despite having nearly two-thirds of Maharashtra's mineral wealth, the region remained economically backward. Its contribution to the state's GDP remains stable around 13-15%, largely due to a persistent industrial backlog, over-reliance on rainfed agriculture, and infrastructural gaps. For the past few decades, this disparity has led to a severe agricultural crisis, which created a serious and widespread difficulty for farmer distress and youth migration. However, a dramatic shift in the situation is being witnessed in 2024-25. Recent policy interventions and massive private investments are rewriting the region's economic narrative. For instance, the state government has secured over ₹5 lakh crore in investment commitments specifically for Vidarbha at the World Economic Forum. The JSW Group's ₹1.5 trillion pledge for a massive steel plant in Gadchiroli, alongside the ₹88,575 crore Wainganga-Nalganga river-linking project, marks a turning point. As of June 2024, 758 irrigation projects are complete, bringing 64% of the potential area under irrigation. Cotton production has also reached to 92.32 lakh bales. although these developments have created unprecedented opportunities, some significant obstacles still remain. The region still recorded 7,334 farmer suicides between 2019 and 2025. Industrial benefits are largely concentrated in Nagpur, leaving districts like Washim, Yavatmal , Buldhana and Gadchiroli behind. This research paper critically examines both the innovative opportunities and the lingering challenges of the Vidarbha economy. It is arguing that sustainable growth , transparent governance, immediate skill development, and equitable distribution of industrial investments across all districts of Vidarbha are necessary.",
+  "keywords": [
+   "Vidarbha Economy",
+   "Industrial Backlog",
+   "Agricultural Crisis",
+   "Wainganga-Nalganga Project",
+   "Skill Development"
+  ],
+  "status": "verified: backup text is a prefix of PDF abstract"
+ },
+ "BJDD-IET2026-1011": {
+  "abstract": "India is in the midst of a major economic transformation, fueled by digital technologies, artificial intelligence (AI), digital platforms, and data-driven business models, as well as technology-enabled public services. The advent of the digital economy has revolutionized how enterprises operate, how consumers use services, how governments provide social welfare programmes and how workers access labour markets. Digitalisation has also opened up new avenues for innovation, entrepreneurship, financial inclusion and sustainable economic growth. Meanwhile, technological change also brings challenges associated with the digital divide, job displacement, privacy concerns, cybersecurity, algorithmic bias, digital literacy and access to high-tech. This paper explores how the Digital economy, Artificial Intelligence and Technological transition is influencing India's economic transition. It is especially geared toward four interrelated areas: economic growth, innovation, inclusion and sustainable development. The paper is written in descriptive and analytical style and is secondary data derived from government reports, institutional publications and latest literature. The importance of digital economy in the Indian economy has been growing with the economic value of digital economy in 2022-23 accounting to 11.74% of national income and expected to rise to 13.42% by 2024-25. Drug delivery through digital payment systems like the Unified Payments Interface (UPI) has also increased digital financial involvement. Its wider economic relevance will be determined by their ability to create productive jobs, increase productivity, mitigate regional and socioeconomic disparities, enhance innovativeness and environmental sustainability. The paper suggests a framework of digital infrastructure, human capital, responsible AI, innovation ecosystems, inclusive access, green technologies and effective governance for inclusive and sustainable digital transformation.",
+  "keywords": [
+   "Digital Economy",
+   "Artificial Intelligence",
+   "Technological Transformation",
+   "Innovation",
+   "Inclusive Growth",
+   "Sustainable Development",
+   "India",
+   "Digital India"
+  ],
+  "status": "verified: backup text is a prefix of PDF abstract"
+ },
+ "BJDD-IET2026-1012": {
+  "abstract": "Artificial Intelligence is causing changes in how people are employed in India. It can help tasks be done more quickly, improve productivity and create new types of jobs. However it can also have a negative impact on certain jobs. This paper discusses the impact that Artificial Intelligence can cause on employment within India. It highlights effects on employment, the loss of old jobs, the effects on young people looking for jobs, and the information technology sector. Data was collected from reports and books written by experts. This shows that the impact of Artificial Intelligence on a person's job isn't always a negative thing. It may change how people are employed and can create new jobs. How much this affects people positively will depend on if they have the opportunity to gain new skills and if there are policies in place to aid everyone.",
+  "keywords": [
+   "Artificial Intelligence",
+   "Employment",
+   "Automation",
+   "Job Creation",
+   "Job Displacement",
+   "Skill Development",
+   "India"
+  ],
+  "status": "verified: backup text is a prefix of PDF abstract"
+ },
+ "BJDD-IET2026-1013": {
+  "abstract": "The fast growth of technology is changing the way businesses run and the way professional services are carried out. I see technology reshaping work. Auditing is also feeling this technology shift, in parts that need people to look at things check them and examine assets. Auditing must learn ways to observe, verify and inspect. Drone technology, also known as Unmanned Aerial Vehicle (UAV) technology has the potential to support auditors by providing a more flexible method of collecting visual and physical information from large, remote or difficult-to-access areas. This research proposes to examine the use of drone technology in auditing and its potential contribution to improving the effectiveness and efficiency of audit procedures. The study will explore how drones can be applied in areas such as verification of fixed assets, inventory observation, warehouse inspections, construction and project audits, agricultural assets and other largescale business locations. At the time the research will consider challenges associated with drone-based auditing, such as cost, regulatory requirements, data privacy, technical skills, reliability of captured information and the need for appropriate professional judgement by auditors. The study will use a combination of secondary data to understand the perceptions and experiences of auditors and other relevant professionals regarding the use of drones in audit activities. The findings are expected to provide an understanding of whether drone technology can complement audit procedures and under what circumstances its use may be appropriate. The research aims to contribute to the growing discussion, on technology-enabled auditing and provide insights into the opportunities and limitations of incorporating drones into modern audit practices.",
+  "keywords": [
+   "Audit & Risk Management",
+   "Professional Judgment",
+   "Drone Technology",
+   "Artificial Intelligence (AI)",
+   "Accounting Information Systems (AIS)",
+   "Decision-Making"
+  ],
+  "status": "verified: backup text is a prefix of PDF abstract"
+ }
+}

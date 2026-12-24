@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="t d">
+<title id="t">AI in Academic Research and Writing</title>
+<desc id="d">Zeel Journal blog banner, article 04</desc>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0F2942"/><stop offset="1" stop-color="#0B1F33"/></linearGradient>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#FFFFFF" stroke-opacity="0.05" stroke-width="1"/></pattern>
+</defs>
+<rect width="1200" height="630" fill="url(#bg)"/>
+<rect width="1200" height="630" fill="url(#grid)"/>
+<circle cx="1010" cy="315" r="250" fill="#173C5E" opacity="0.55"/>
+<circle cx="1010" cy="315" r="205" fill="none" stroke="#C88A1E" stroke-opacity="0.55" stroke-width="2"/>
+<rect x="0" y="0" width="14" height="630" fill="#C88A1E"/>
+<text x="80" y="110" font-family="'Plus Jakarta Sans', Arial, Helvetica, sans-serif" font-size="22" font-weight="700" letter-spacing="4" fill="#C88A1E">Zeel Journal BLOG  •  ARTICLE 04</text>
+<rect x="80" y="132" width="90" height="4" fill="#C88A1E"/>
+<text x="80" y="260" font-family="Merriweather, Georgia, 'Times New Roman', serif" font-size="52" font-weight="700" fill="#FFFFFF"><tspan x="80" dy="0">AI in Academic Research</tspan><tspan x="80" dy="62">and Writing</tspan></text>
+<text x="80" y="420" font-family="'Plus Jakarta Sans', Arial, Helvetica, sans-serif" font-size="28" fill="#F6E8C8">Ethical Use, Risks &amp; Best Practices</text>
+<line x1="80" y1="520" x2="640" y2="520" stroke="#FFFFFF" stroke-opacity="0.25"/>
+<text x="80" y="560" font-family="Merriweather, Georgia, serif" font-size="22" font-weight="700" fill="#FFFFFF">Zeel Multidisciplinary Research Journal</text>
+<text x="80" y="591" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="18" fill="#B8C7D6">Open-Access  •  Peer-Reviewed  •  Multidisciplinary</text>
+<g transform="translate(830 135)">
+<path d="M40 230 L170 250 L300 230 L300 310 L170 330 L40 310 Z" fill="#FFFFFF" opacity="0.96"/>
+<path d="M170 250 L170 330" stroke="#B8C7D6" stroke-width="4"/>
+<rect x="95" y="55" width="150" height="150" rx="18" fill="#173C5E" stroke="#C88A1E" stroke-width="8"/>
+<rect x="130" y="90" width="80" height="80" rx="10" fill="#C88A1E"/>
+<text x="170" y="145" font-family="Georgia, 'Times New Roman', serif" font-size="46" font-weight="700" fill="#0F2942" text-anchor="middle">AI</text>
+<g stroke="#F6E8C8" stroke-width="8" stroke-linecap="round">
+<line x1="125" y1="55" x2="125" y2="28"/><line x1="170" y1="55" x2="170" y2="28"/><line x1="215" y1="55" x2="215" y2="28"/>
+<line x1="125" y1="205" x2="125" y2="228"/><line x1="215" y1="205" x2="215" y2="228"/>
+<line x1="95" y1="95" x2="68" y2="95"/><line x1="95" y1="140" x2="68" y2="140"/><line x1="95" y1="180" x2="68" y2="180"/>
+<line x1="245" y1="95" x2="272" y2="95"/><line x1="245" y1="140" x2="272" y2="140"/><line x1="245" y1="180" x2="272" y2="180"/>
+</g></g>
+</svg>

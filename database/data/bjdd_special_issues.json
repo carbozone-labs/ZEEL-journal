@@ -1,0 +1,337 @@
+[
+  {
+    "id": 1,
+    "source_url": "https://bjddjournal.org/special-issues/4",
+    "title": "BODHIVRUKSHA JOURNAL OF DIVERSE DISCIPLINE",
+    "banner_image": "banners/special_issue_1.jpg",
+    "details": [
+      "editor@bjddjournal.org +91 8600071634, +91 98903 82132 Open-Access, Transparent Peer-Reviewed, Refereed",
+      "editor@bjddjournal.org +91 8600071634, +91 98903 82132",
+      "Open-Access, Transparent Peer-Reviewed, Refereed",
+      "Bi-monthly Multilingual Academic Research Multidisciplinary",
+      "Home About About the Journal Call For Papers Policy Editorial Board Publication Current Issue Archives Special Issues & Conferences Authors Blogs Contact Us FAQs Submit Paper"
+    ],
+    "total_articles": 0,
+    "articles": []
+  },
+  {
+    "id": 2,
+    "source_url": "https://bjddjournal.org/special-issues/3",
+    "title": "BODHIVRUKSHA JOURNAL OF DIVERSE DISCIPLINE",
+    "banner_image": "banners/special_issue_2.jpg",
+    "details": [
+      "editor@bjddjournal.org +91 8600071634, +91 98903 82132 Open-Access, Transparent Peer-Reviewed, Refereed",
+      "editor@bjddjournal.org +91 8600071634, +91 98903 82132",
+      "Open-Access, Transparent Peer-Reviewed, Refereed",
+      "Bi-monthly Multilingual Academic Research Multidisciplinary",
+      "Home About About the Journal Call For Papers Policy Editorial Board Publication Current Issue Archives Special Issues & Conferences Authors Blogs Contact Us FAQs Submit Paper"
+    ],
+    "total_articles": 12,
+    "articles": [
+      {
+        "title": "AI-BASED DETECTION AND CLASSIFICATION OF PROTECTIVE COATING DEFECTS IN DEFENCE PLATFORMS : A Standards-Aligned Survey and Proposed Framework",
+        "authors": "Saee Sachin Kadam,Prof.Ashima Mahendra",
+        "pages": "",
+        "paper_id": "BJDD-2026-00082",
+        "registration_id": "",
+        "doi": "",
+        "abstract": "Protective coatings are the first line of defence against corrosion on naval, aerospace and land defence platforms, yet their condition is still judged largely by human visual inspection, which is subjective, difficult to audit and hard to scale across a fleet. Recent d...",
+        "article_url": "https://bjddjournal.org/special-issues/3/articles/7",
+        "original_pdf_url": "https://bjddjournal.org/special-issues/3/articles/7/pdf",
+        "local_pdf_path": "pdfs/BJDD-2026-00082.pdf"
+      },
+      {
+        "title": "PRIVACY-PRESERVING MULTIMODAL AI FOR REAL-TIME PERSONALIZED LEARNING OF STUDENTS WITH DISABILITIES",
+        "authors": "Aarvee Vijay Nimbalkar,Dr. Vishal Puranik",
+        "pages": "",
+        "paper_id": "BJDD-2026-00083",
+        "registration_id": "",
+        "doi": "",
+        "abstract": "Classrooms that rely on a single, general-purpose AI tool to support students with disabilities tend to cover very little of what those students actually need, because such tools are built for one input or output channel and cannot adjust a lesson in response to how a s...",
+        "article_url": "https://bjddjournal.org/special-issues/3/articles/8",
+        "original_pdf_url": "https://bjddjournal.org/special-issues/3/articles/8/pdf",
+        "local_pdf_path": "pdfs/BJDD-2026-00083.pdf"
+      },
+      {
+        "title": "AIoT-Based Smart Public Toilet Management System: An ESP32 Prototype with Cloud Logging, a Multi-Location Dashboard and a Staged Hygiene-Analytics Plan",
+        "authors": "Abhishek Bandgar,Soha Ghaniwale,Dr. Vishal Puranik",
+        "pages": "",
+        "paper_id": "BJDD-2026-00088",
+        "registration_id": "",
+        "doi": "",
+        "abstract": "Most public toilets are cleaned on a timetable. Nobody counts how many people actually used them, nobody notices the water tank running low until it is empty, and the air inside can turn hot and damp for hours without anyone knowing. We built a small prototype to see ho...",
+        "article_url": "https://bjddjournal.org/special-issues/3/articles/9",
+        "original_pdf_url": "https://bjddjournal.org/special-issues/3/articles/9/pdf",
+        "local_pdf_path": "pdfs/BJDD-2026-00088.pdf"
+      },
+      {
+        "title": "Generative AI for Early Detection of Depression Using Multimodal Data: A Review",
+        "authors": "Soha Ghaniwale,Prof.Ashima Mahendra",
+        "pages": "",
+        "paper_id": "BJDD-2026-00092",
+        "registration_id": "",
+        "doi": "",
+        "abstract": "Depression is a major mental-health condition that affects emotion, behaviour, communication and daily functioning, and its early identification remains a significant challenge for both clinicians and researchers. Conventional assessment relies mainly on clinical interv...",
+        "article_url": "https://bjddjournal.org/special-issues/3/articles/10",
+        "original_pdf_url": "https://bjddjournal.org/special-issues/3/articles/10/pdf",
+        "local_pdf_path": "pdfs/BJDD-2026-00092.pdf"
+      },
+      {
+        "title": "AI-Based Snoring Detection and Early Sleep Apnea Prediction Using Deep Learning: Review",
+        "authors": "Aditi Deokar,Dr. Vishal Puranik",
+        "pages": "",
+        "paper_id": "BJDD-2026-00095",
+        "registration_id": "",
+        "doi": "",
+        "abstract": "Obstructive sleep apnea (OSA) is largely underdiagnosed due to the reference test, overnight polysomnography (PSG) requiring a sleep laboratory and trained staff. Because loud, habitual snoring is among the first outward signs of OSA, a number of recent studies ask whet...",
+        "article_url": "https://bjddjournal.org/special-issues/3/articles/11",
+        "original_pdf_url": "https://bjddjournal.org/special-issues/3/articles/11/pdf",
+        "local_pdf_path": "pdfs/BJDD-2026-00095.pdf"
+      },
+      {
+        "title": "Retrieval-Augmented Generation for Enhancing Large Language Models with External Knowledge: A Critical Theoretical Review",
+        "authors": "Dhruv Mandal,Arvind R. Gautam,Dr. Vishal Puranik",
+        "pages": "",
+        "paper_id": "BJDD-2026-00089",
+        "registration_id": "",
+        "doi": "",
+        "abstract": "During their training, Large Language Models (LLMs) learn their knowledge in the form of parameters. As a result, LLMs can be prone to hallucination (generation of misinformation) and have outdated information. They are also limited in terms of what they can understand...",
+        "article_url": "https://bjddjournal.org/special-issues/3/articles/12",
+        "original_pdf_url": "https://bjddjournal.org/special-issues/3/articles/12/pdf",
+        "local_pdf_path": "pdfs/BJDD-2026-00089.pdf"
+      },
+      {
+        "title": "GENERATIVE AI FOR AUTOMATED SOFTWARE PROJECT PLANNING",
+        "authors": "Vighnesh Jaywant Alhat, Prof. Rupali Wagh",
+        "pages": "",
+        "paper_id": "BJDD-2026-00094",
+        "registration_id": "",
+        "doi": "",
+        "abstract": "Software project planning involves defining the scope, requirements, stakeholders’ roles, task dependencies, duration of each task and potential risks. For the most part, these activities are carried out manually and highly depend on the experience of project managers....",
+        "article_url": "https://bjddjournal.org/special-issues/3/articles/13",
+        "original_pdf_url": "https://bjddjournal.org/special-issues/3/articles/13/pdf",
+        "local_pdf_path": "pdfs/BJDD-2026-00094.pdf"
+      },
+      {
+        "title": "ADAPTIVE HYBRID FRAMEWORK FOR FACIAL PRIVACY PROTECTION AGAINST UNAUTHORIZED FACE RECOGNITION",
+        "authors": "Mohammadi Arif Pathan,Prof. Supriya Survase",
+        "pages": "",
+        "paper_id": "BJDD-2026-00091",
+        "registration_id": "",
+        "doi": "",
+        "abstract": "Facial recognition technology has become an important component of modern computer vision systems and is widely used for authentication, surveillance, access control, social media applications, and identity verification. However, the increasing use of automated facial r...",
+        "article_url": "https://bjddjournal.org/special-issues/3/articles/14",
+        "original_pdf_url": "https://bjddjournal.org/special-issues/3/articles/14/pdf",
+        "local_pdf_path": "pdfs/BJDD-2026-00091.pdf"
+      },
+      {
+        "title": "Deep Learning-Based Fruit and Vegetable Quality Grading Using Computer Vision: Recent Advances, Challenges, and Future Directions:Review",
+        "authors": "Shubham Bhimrao Pote, Prof. Jayshree Suryawanshi",
+        "pages": "",
+        "paper_id": "BJDD-2026-00106",
+        "registration_id": "",
+        "doi": "",
+        "abstract": "The grading of fruits and vegetables is mostly dependent on subjective visual inspection techniques that require labor. Computers and advanced machine learning systems can help to invent non-destructive tools for quality evaluation of fruits and vegetables based on colo...",
+        "article_url": "https://bjddjournal.org/special-issues/3/articles/15",
+        "original_pdf_url": "https://bjddjournal.org/special-issues/3/articles/15/pdf",
+        "local_pdf_path": "pdfs/BJDD-2026-00106.pdf"
+      },
+      {
+        "title": "Space Debris Detection Using Deep Learning and Computer Vision: Survey and Proposed Detection Pipeline",
+        "authors": "Vedant Kamble, Prof. Geeta Kodabagi,Prof. Arvind R. Gautam,Dr. Vishal Puranik,Prof. Jayshree Suryawanshi",
+        "pages": "",
+        "paper_id": "BJDD-2026-00108",
+        "registration_id": "",
+        "doi": "",
+        "abstract": "Vedant Kamble, Prof. Geeta Kodabagi,Prof. Arvind R. Gautam,Dr. Vishal Puranik,Prof. Jayshree Suryawanshi",
+        "article_url": "https://bjddjournal.org/special-issues/3/articles/16",
+        "original_pdf_url": "https://bjddjournal.org/special-issues/3/articles/16/pdf",
+        "local_pdf_path": "pdfs/BJDD-2026-00108.pdf"
+      },
+      {
+        "title": "A REVIEW OF ANTI-SPOOFING AND SPEAKER VERIFICATION TECHNIQUES FOR PRIVACY-FIRST, ON-DEVICE DETECTION OF AI-CLONED VOICE SCAMS AND FAMILY VOICE VERIFICATION",
+        "authors": "Shravani Suryawanshi,Prof. Varsha Babar",
+        "pages": "",
+        "paper_id": "BJDD-2026-00120",
+        "registration_id": "",
+        "doi": "",
+        "abstract": "Cloned voices are now cheap to make and easy to misuse in phone scams that imitate a relative or a colleague. This review paper examines what the research literature offers for defending ordinary users against such calls and uses it to propose Voice-Clone Guardian, a mo...",
+        "article_url": "https://bjddjournal.org/special-issues/3/articles/17",
+        "original_pdf_url": "https://bjddjournal.org/special-issues/3/articles/17/pdf",
+        "local_pdf_path": "pdfs/BJDD-2026-00120.pdf"
+      },
+      {
+        "title": "An Explainable Risk-Aware Framework for Governing and Monitoring Shadow AI in Enterprise Environments",
+        "authors": "Shradha Vilas Kharabi,Prof. Supriya Survase",
+        "pages": "",
+        "paper_id": "BJDD-2026-00113",
+        "registration_id": "",
+        "doi": "",
+        "abstract": "Generative AI assistants are now being used for work purposes, often beyond the view of enterprise IT, security, and compliance functions, creating a shadowy14 area where data usage is difficult to track and responsibility hard to establish. By analyzing six different p...",
+        "article_url": "https://bjddjournal.org/special-issues/3/articles/18",
+        "original_pdf_url": "https://bjddjournal.org/special-issues/3/articles/18/pdf",
+        "local_pdf_path": "pdfs/BJDD-2026-00113.pdf"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "source_url": "https://bjddjournal.org/special-issues/2",
+    "title": "BODHIVRUKSHA JOURNAL OF DIVERSE DISCIPLINE",
+    "banner_image": "banners/special_issue_3.jpg",
+    "details": [
+      "editor@bjddjournal.org +91 8600071634, +91 98903 82132 Open-Access, Transparent Peer-Reviewed, Refereed",
+      "editor@bjddjournal.org +91 8600071634, +91 98903 82132",
+      "Open-Access, Transparent Peer-Reviewed, Refereed",
+      "Bi-monthly Multilingual Academic Research Multidisciplinary",
+      "Home About About the Journal Call For Papers Policy Editorial Board Publication Current Issue Archives Special Issues & Conferences Authors Blogs Contact Us FAQs Submit Paper"
+    ],
+    "total_articles": 12,
+    "articles": [
+      {
+        "title": "Structural Transformation, Sectoral Dynamics, and Challenges to Sustainable Development in the Indian Economy",
+        "authors": "Dr. Santosh Devidas Mohadhare",
+        "pages": "",
+        "paper_id": "BJDD-IET2026-1015",
+        "registration_id": "",
+        "doi": "",
+        "abstract": "The 1991 economic reforms marked a critical departure from India's post-independence centralized planning model, which had fostered an expansive public sector but eventually led to stagflation and a severe balance-of-payments crisis by the close of the 1980s. This polic...",
+        "article_url": "https://bjddjournal.org/special-issues/2/articles/97",
+        "original_pdf_url": "https://bjddjournal.org/special-issues/2/articles/97/pdf",
+        "local_pdf_path": "pdfs/BJDD-IET2026-1015.pdf"
+      },
+      {
+        "title": "Inclusive Growth in Post-Pandemic India: Analyzing Government Schemes for Poverty Alleviation and Employment Generation",
+        "authors": "Dr. Jeetu Singh Rana",
+        "pages": "",
+        "paper_id": "BJDD-IET2026-1027",
+        "registration_id": "",
+        "doi": "",
+        "abstract": "The impact of the pandemic of coronavirus (COVID-19) has resulted in an unprecedented disruption of the global economy. Developing countries like India experienced increased unemployment and a growing disparity of income levels and poverty. To overcome this problem, the...",
+        "article_url": "https://bjddjournal.org/special-issues/2/articles/98",
+        "original_pdf_url": "https://bjddjournal.org/special-issues/2/articles/98/pdf",
+        "local_pdf_path": "pdfs/BJDD-IET2026-1027.pdf"
+      },
+      {
+        "title": "Women Entrepreneurship in Vidarbha: Challenges, Opportunities and Its Contribution to Regional Economic Development",
+        "authors": "Dr. Hemlata D. Mor",
+        "pages": "",
+        "paper_id": "BJDD-IET2026-1058",
+        "registration_id": "",
+        "doi": "",
+        "abstract": "Women entrepreneurship plays an important role in inclusive economic development, employment generation, income creation and social empowerment. Vidarbha has considerable scope for women-led enterprises in retail trade, food processing, agriculture-related activities, h...",
+        "article_url": "https://bjddjournal.org/special-issues/2/articles/99",
+        "original_pdf_url": "https://bjddjournal.org/special-issues/2/articles/99/pdf",
+        "local_pdf_path": "pdfs/BJDD-IET2026-1058.pdf"
+      },
+      {
+        "title": "Student Entrepreneurship as a Driver of Innovation, Employment Generation and Sustainable Development: A Conceptual Framework for Alappuzha’s Blue Economy",
+        "authors": "Dr. Anu G. S.",
+        "pages": "",
+        "paper_id": "BJDD-IET2026-1080",
+        "registration_id": "",
+        "doi": "",
+        "abstract": "Blue economy provides significant opportunities for economic development through the responsible utilisation of aquatic resources, marine-related industries, tourism, fisheries and associated economic activities. Alappuzha district in Kerala possesses considerable poten...",
+        "article_url": "https://bjddjournal.org/special-issues/2/articles/100",
+        "original_pdf_url": "https://bjddjournal.org/special-issues/2/articles/100/pdf",
+        "local_pdf_path": "pdfs/BJDD-IET2026-1080.pdf"
+      },
+      {
+        "title": "Children’s Literature and Young Adult Fiction: Evolution, Themes, and Cultural Impact",
+        "authors": "Jivan A. Solanke",
+        "pages": "",
+        "paper_id": "BJDD-IET2026-1025",
+        "registration_id": "",
+        "doi": "",
+        "abstract": "Children’s literature and young adult fiction have an important place in the development of literature and society. These forms of writing entertain young readers, but they also help them understand human relationships, social values, cultural traditions, and the proble...",
+        "article_url": "https://bjddjournal.org/special-issues/2/articles/101",
+        "original_pdf_url": "https://bjddjournal.org/special-issues/2/articles/101/pdf",
+        "local_pdf_path": "pdfs/BJDD-IET2026-1025.pdf"
+      },
+      {
+        "title": "Economic Development of Vidarbha: Issues, Challenges, and Emerging Opportunities",
+        "authors": "Dr. Digambar B. Rode,Vipul Vilas Waghmare",
+        "pages": "",
+        "paper_id": "BJDD-IET2026-1090",
+        "registration_id": "",
+        "doi": "",
+        "abstract": "Vidarbha is an important geographical and economic region of Maharashtra, India. The Vidarbha has 11 districts, Nagpur and Amravati are two revenue divisions. Vidarbha has considerable natural resources, potential farming, good ecological conditions & healthy forest, wi...",
+        "article_url": "https://bjddjournal.org/special-issues/2/articles/102",
+        "original_pdf_url": "https://bjddjournal.org/special-issues/2/articles/102/pdf",
+        "local_pdf_path": "pdfs/BJDD-IET2026-1090.pdf"
+      },
+      {
+        "title": "FROM DUTY-TIME PRESSURES TO FAMILY-CARE DEMANDS: AN EXPLORATORY STUDY OF WORK– FAMILY STRAIN AMONG WOMEN POLICE PERSONNEL IN YAVATMAL DISTRICT",
+        "authors": "Aniruddh Panditrao Narkhedkar,Prof. Dr. Prasad A. Khanzode",
+        "pages": "",
+        "paper_id": "BJDD-IET2026-1001",
+        "registration_id": "",
+        "doi": "",
+        "abstract": "The inclusion of women in policing has increased the ability to address crimes and issues affecting women and children however creates work-life balance issues within police organisations. This exploratory research looks at how women in policing experience work-life bal...",
+        "article_url": "https://bjddjournal.org/special-issues/2/articles/103",
+        "original_pdf_url": "https://bjddjournal.org/special-issues/2/articles/103/pdf",
+        "local_pdf_path": "pdfs/BJDD-IET2026-1001.pdf"
+      },
+      {
+        "title": "The Role of ‘Jalyukt Shivar Abhiyan’ in Inclusive and Sustainable Agricultural Development: A Critical Study of Jalgaon District",
+        "authors": "Mrs. Savita Keshav Gaidhani,Prof. Dr. Sambhaji Kisan Kadam,Prof. Dr. Jitendra Dagadu Talware",
+        "pages": "",
+        "paper_id": "BJDD-IET2026-1008",
+        "registration_id": "",
+        "doi": "",
+        "abstract": "Mrs. Savita Keshav Gaidhani,Prof. Dr. Sambhaji Kisan Kadam,Prof. Dr. Jitendra Dagadu Talware",
+        "article_url": "https://bjddjournal.org/special-issues/2/articles/104",
+        "original_pdf_url": "https://bjddjournal.org/special-issues/2/articles/104/pdf",
+        "local_pdf_path": "pdfs/BJDD-IET2026-1008.pdf"
+      },
+      {
+        "title": "Vidarbha Economy: Opportunities and Challenges",
+        "authors": "Dr. Pravin Deorao Gawai",
+        "pages": "",
+        "paper_id": "BJDD-IET2026-1010",
+        "registration_id": "",
+        "doi": "",
+        "abstract": "Vidarbha is a unique example of regional economic development. Despite having nearly two-thirds of Maharashtra's mineral wealth, the region remained economically backward. Its contribution to the state's GDP remains stable around 13-15%, largely due to a persistent indu...",
+        "article_url": "https://bjddjournal.org/special-issues/2/articles/105",
+        "original_pdf_url": "https://bjddjournal.org/special-issues/2/articles/105/pdf",
+        "local_pdf_path": "pdfs/BJDD-IET2026-1010.pdf"
+      },
+      {
+        "title": "Digital Economy and Artificial Intelligence in India: Technological Transformation for Inclusive Growth and Sustainable Development",
+        "authors": "Dr. Kavita R. Kirdak",
+        "pages": "",
+        "paper_id": "BJDD-IET2026-1011",
+        "registration_id": "",
+        "doi": "",
+        "abstract": "India is in the midst of a major economic transformation, fueled by digital technologies, artificial intelligence (AI), digital platforms, and data-driven business models, as well as technology-enabled public services. The advent of the digital economy has revolutionize...",
+        "article_url": "https://bjddjournal.org/special-issues/2/articles/106",
+        "original_pdf_url": "https://bjddjournal.org/special-issues/2/articles/106/pdf",
+        "local_pdf_path": "pdfs/BJDD-IET2026-1011.pdf"
+      },
+      {
+        "title": "Artificial the Indian Labour Market: Employment Trends, Skill Gaps and Emerging Opportunities",
+        "authors": "Dr. Nasiket Govindrao Suryavanshi",
+        "pages": "",
+        "paper_id": "BJDD-IET2026-1012",
+        "registration_id": "",
+        "doi": "",
+        "abstract": "Artificial Intelligence is causing changes in how people are employed in India. It can help tasks be done more quickly, improve productivity and create new types of jobs. However it can also have a negative impact on certain jobs. This paper discusses the impact that Ar...",
+        "article_url": "https://bjddjournal.org/special-issues/2/articles/107",
+        "original_pdf_url": "https://bjddjournal.org/special-issues/2/articles/107/pdf",
+        "local_pdf_path": "pdfs/BJDD-IET2026-1012.pdf"
+      },
+      {
+        "title": "AUDITING USING DRONE TECHNOLOGY: AN EXPLORATORY STUDY ON THE APPLICATION, BENEFITS AND CHALLENGES OF DRONES IN MODERN AUDITING",
+        "authors": "CA Sajid Najmuddin Sayyad",
+        "pages": "",
+        "paper_id": "BJDD-IET2026-1013",
+        "registration_id": "",
+        "doi": "",
+        "abstract": "The fast growth of technology is changing the way businesses run and the way professional services are carried out. I see technology reshaping work. Auditing is also feeling this technology shift, in parts that need people to look at things check them and examine assets...",
+        "article_url": "https://bjddjournal.org/special-issues/2/articles/108",
+        "original_pdf_url": "https://bjddjournal.org/special-issues/2/articles/108/pdf",
+        "local_pdf_path": "pdfs/BJDD-IET2026-1013.pdf"
+      }
+    ]
+  }
+]
