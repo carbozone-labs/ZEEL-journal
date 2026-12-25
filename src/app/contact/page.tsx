@@ -1,3 +1,4 @@
+import { PUBLISHERS } from "@backend/data/publishers";
 import { Mail, MapPin, Phone, Clock } from "lucide-react";
 import { getJournalConfig } from "@backend/data/journal-data";
 import { SectionHeading } from "@frontend/components/ui/SectionHeading";
@@ -25,9 +26,12 @@ export default async function ContactPage() {
               <h3 className="text-base font-serif font-bold text-navy">
                 Editorial Office Address
               </h3>
-              <p className="text-sm text-slate-600 mt-1 leading-relaxed">
-                Eagle Leap Publication, {config.officeAddress}
-              </p>
+              {PUBLISHERS.map((publisher) => (
+                <p key={publisher.name} className="text-sm text-slate-600 mt-2 leading-relaxed">
+                  <strong className="block text-navy">{publisher.name}</strong>
+                  {publisher.address}
+                </p>
+              ))}
             </div>
           </div>
 

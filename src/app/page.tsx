@@ -1,3 +1,4 @@
+import { PUBLISHER_NAMES } from "@backend/data/publishers";
 import Link from "next/link";
 import {
   Award,
@@ -54,13 +55,13 @@ export default async function HomePage() {
     { label: "Journal Title", value: config.journalTitle },
     {
       label: "ISSN",
-      value: `${config.issnOnline} (Online) | ${config.issnPrint} (Print)`,
+      value: "",
     },
-    { label: "Website", value: "bjddjournal.org" },
+    { label: "Website", value: "" },
     { label: "Email", value: config.contactEmail },
     { label: "Publication Frequency", value: config.publicationFrequency },
     { label: "Language", value: config.languagesAccepted },
-    { label: "Publisher", value: "Eagle Leap Publication" },
+    { label: "Publisher", value: PUBLISHER_NAMES },
     { label: "Impact Factor", value: config.impactFactor },
     { label: "Journal Status", value: "National Level Open Access" },
     { label: "Research Availability", value: "Available Online" },
@@ -92,7 +93,7 @@ export default async function HomePage() {
             </h2>
 
             <p className="text-slate-200 text-base max-w-2xl leading-relaxed">
-              {config.journalSubtitle} — Published by Eagle Leap Publication in
+              {config.journalSubtitle} — Published by {PUBLISHER_NAMES} in
               English, Hindi, and Marathi.
             </p>
 

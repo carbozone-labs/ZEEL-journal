@@ -80,7 +80,7 @@ export async function GET(request: Request) {
   const baseUrl = `${siteUrl}/api/oai`;
 
   let journalTitle = "Zeel Multidisciplinary Research Journal";
-  let adminEmail = "editor@bjddjournal.org";
+  let adminEmail = "sanketrl1008@gmail.com";
   let issnOnline = "3139-1486";
   try {
     const config = await getJournalConfig();
@@ -289,7 +289,7 @@ ${subjects}
           <dc:type>Text</dc:type>
           <dc:format>application/pdf</dc:format>
           <dc:identifier>${escapeXml(articleUrl)}</dc:identifier>${doiLine}
-          <dc:source>${escapeXml(journalTitle)} (ISSN ${escapeXml(issnOnline)}), Vol. ${a.issue.volume.volumeNumber}, Issue ${a.issue.issueNumber}</dc:source>
+          <dc:source>${escapeXml(journalTitle)}${issnOnline ? ` (ISSN ${escapeXml(issnOnline)})` : ""}, Vol. ${a.issue.volume.volumeNumber}, Issue ${a.issue.issueNumber}</dc:source>
           <dc:rights>CC BY 4.0</dc:rights>
         </oai_dc:dc>
       </metadata>

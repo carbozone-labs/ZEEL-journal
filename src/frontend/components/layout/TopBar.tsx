@@ -1,5 +1,4 @@
 import { Mail, Phone, ShieldCheck } from "lucide-react";
-import { LanguageSwitcher } from "@frontend/components/layout/LanguageSwitcher";
 
 interface TopBarProps {
   email: string;
@@ -32,7 +31,6 @@ export function TopBar({ email, phone }: TopBarProps) {
             />
             <span>Open-Access, Transparent Peer-Reviewed, Refereed</span>
           </div>
-          <LanguageSwitcher />
         </div>
       </div>
     </div>

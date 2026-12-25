@@ -123,7 +123,7 @@ export function buildCrossrefXml(article: ExportableArticle): string {
     <timestamp>${timestamp}</timestamp>
     <depositor>
       <depositor_name>${escapeXml(article.journalTitle)}</depositor_name>
-      <email_address>editor@bjddjournal.org</email_address>
+      <email_address>sanketrl1008@gmail.com</email_address>
     </depositor>
     <registrant>${escapeXml(article.journalTitle)}</registrant>
   </head>

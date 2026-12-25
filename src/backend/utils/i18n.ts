@@ -1,16 +1,9 @@
-import { cookies } from "next/headers";
 
 export type SupportedLocale = "en" | "hi" | "mr";
 export const LOCALE_COOKIE_NAME = "bjdd_locale";
 
 export async function getActiveLocale(): Promise<SupportedLocale> {
-  try {
-    const store = await cookies();
-    const raw = store.get(LOCALE_COOKIE_NAME)?.value;
-    if (raw === "hi" || raw === "mr" || raw === "en") return raw;
-  } catch {
-    // Fallback to English if cookies unavailable
-  }
+  // Language switcher is removed, so the public site is always English.
   return "en";
 }
 

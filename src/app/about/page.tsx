@@ -1,3 +1,4 @@
+import { PUBLISHERS, PUBLISHER_NAMES } from "@backend/data/publishers";
 import Link from "next/link";
 import {
   BookOpen,
@@ -86,7 +87,7 @@ export default async function AboutPage() {
             <p className="text-base text-slate-700 leading-relaxed whitespace-pre-line">
               {localizedAbout
                 ? localizedAbout.body
-                : `Established in ${config.estdYear} and published by Eagle Leap Publication, ${config.journalTitle} (${config.journalShortTitle}) is a peer-reviewed, open-access, national-level multidisciplinary and multilingual journal publishing high-quality research in English, Hindi, and Marathi.`}
+                : `Published by ${PUBLISHER_NAMES}, ${config.journalTitle} (${config.journalShortTitle}) is a peer-reviewed, open-access, national-level multidisciplinary and multilingual journal publishing high-quality research in English, Hindi, and Marathi.`}
             </p>
             <div className="mt-5 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 bg-navy-50/80 p-4 rounded-lg border border-navy-100 text-sm">
               <div>
@@ -103,7 +104,13 @@ export default async function AboutPage() {
               </div>
               <div>
                 <span className="text-slate-600 block text-xs">Publisher &amp; Office</span>
-                <strong className="text-navy">Eagle Leap Publication, {config.officeAddress}</strong>
+                <strong className="text-navy">
+                  {PUBLISHERS.map((publisher) => (
+                    <span key={publisher.name} className="block mb-2">
+                      {publisher.name}, {publisher.address}
+                    </span>
+                  ))}
+                </strong>
               </div>
             </div>
           </section>

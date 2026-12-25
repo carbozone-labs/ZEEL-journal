@@ -1,7 +1,7 @@
+import { PUBLISHERS, PUBLISHER_NAMES } from "@backend/data/publishers";
 import Link from "next/link";
 import { Download, Mail, MapPin, Phone } from "lucide-react";
 import type { JournalConfig } from "@backend/data/journal-data";
-import { VisitorCounter } from "@frontend/components/layout/VisitorCounter";
 
 interface FooterTemplate {
   id: string;
@@ -26,10 +26,7 @@ export function Footer({ config, templates }: FooterProps) {
           <p className="text-sm text-slate-300 leading-relaxed">
             {config.journalTitle} is a peer-reviewed, open-access,
             national-level multidisciplinary and multilingual journal published
-            by Eagle Leap Publication in English, Hindi, and Marathi.
-          </p>
-          <p className="text-xs text-gold font-medium">
-            {config.issnOnline} (Online) | {config.issnPrint} (Print)
+            by {PUBLISHER_NAMES} in English, Hindi, and Marathi.
           </p>
         </div>
 
@@ -38,13 +35,18 @@ export function Footer({ config, templates }: FooterProps) {
             Publisher &amp; Editorial Office
           </h2>
           <ul className="space-y-2.5 text-sm">
-            <li className="flex items-start gap-2.5">
-              <MapPin
-                className="w-4 h-4 text-gold shrink-0 mt-0.5"
-                aria-hidden="true"
-              />
-              <span>Eagle Leap Publication, {config.officeAddress}</span>
-            </li>
+            {PUBLISHERS.map((publisher) => (
+              <li key={publisher.name} className="flex items-start gap-2.5">
+                <MapPin
+                  className="w-4 h-4 text-gold shrink-0 mt-0.5"
+                  aria-hidden="true"
+                />
+                <span>
+                  <strong className="block text-white">{publisher.name}</strong>
+                  {publisher.address}
+                </span>
+              </li>
+            ))}
             <li className="flex items-center gap-2.5">
               <Mail className="w-4 h-4 text-gold shrink-0" aria-hidden="true" />
               <a
@@ -137,10 +139,6 @@ export function Footer({ config, templates }: FooterProps) {
               </li>
             ))}
           </ul>
-
-          <div className="pt-2">
-            <VisitorCounter />
-          </div>
         </div>
       </div>
 
@@ -148,9 +146,9 @@ export function Footer({ config, templates }: FooterProps) {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-slate-300">
           <p>
             © 2026 ZEEL MULTIDISCIPLINARY RESEARCH JOURNAL (Zeel Journal) | Published
-            by Eagle Leap Publication. All Rights Reserved.
+            by {PUBLISHER_NAMES}. All Rights Reserved.
           </p>
-          <p>Website: bjddjournal.org • English, Hindi &amp; Marathi</p>
+          <p>Website: • English, Hindi &amp; Marathi</p>
         </div>
       </div>
     </footer>

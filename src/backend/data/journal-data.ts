@@ -23,6 +23,19 @@ export interface JournalConfig {
   languagesAccepted: string;
 }
 
+// Fixed values: these win over the database settings.
+// Delete a line to control that field from the admin CMS again.
+const OVERRIDES: Partial<JournalConfig> = {
+  contactEmail: "sanketrl1008@gmail.com",
+  contactPhone: "9689153939",
+  issnOnline: "",
+  issnPrint: "",
+  impactFactor: "",
+  estdYear: "",
+  officeAddress:
+    "Mule Chawl, Dattawadi, Akurdi, Pune – 411033, Maharashtra, India",
+};
+
 const DEFAULT_CONFIG: JournalConfig = {
   journalTitle: "ZEEL MULTIDISCIPLINARY RESEARCH JOURNAL",
   journalShortTitle: "Zeel Journal",
@@ -94,9 +107,10 @@ export async function getJournalConfig(): Promise<JournalConfig> {
         DEFAULT_CONFIG.publicationFrequency,
       languagesAccepted:
         map.get("languages_accepted") ?? DEFAULT_CONFIG.languagesAccepted,
+      ...OVERRIDES,
     };
   } catch {
-    return DEFAULT_CONFIG;
+    return { ...DEFAULT_CONFIG, ...OVERRIDES };
   }
 }
 

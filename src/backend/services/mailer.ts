@@ -92,7 +92,7 @@ function buildStatusEmailHtml(data: StatusEmailData): string {
                 <strong style="color: #095D48;">Next Steps for Final Publication:</strong>
                 <ol style="margin: 8px 0 0; padding-left: 18px; line-height: 1.6;">
                   <li>Remit the Paper Processing Charge: <strong>₹900 INR</strong> (Indian Authors) or <strong>$14 USD</strong> (Foreign Authors).</li>
-                  <li>Complete &amp; return the <a href="${siteUrl}/templates/copyright-form.pdf">Copyright Transfer Form</a> and <a href="${siteUrl}/templates/undertaking-form.pdf">Author Undertaking Form</a> to editor@bjddjournal.org citing <strong>${escapeHtml(data.paperId)}</strong>.</li>
+                  <li>Complete &amp; return the <a href="${siteUrl}/templates/copyright-form.pdf">Copyright Transfer Form</a> and <a href="${siteUrl}/templates/undertaking-form.pdf">Author Undertaking Form</a> to sanketrl1008@gmail.com citing <strong>${escapeHtml(data.paperId)}</strong>.</li>
                 </ol>
               </div>`
             : ""
@@ -163,7 +163,7 @@ export async function sendSingleEmail(params: {
   const from =
     process.env.RESEND_FROM_EMAIL ||
     process.env.MAIL_FROM ||
-    "Editorial Office <editor@bjddjournal.org>";
+    "Editorial Office <sanketrl1008@gmail.com>";
 
   try {
     const existing = await prisma.emailLog.findUnique({
@@ -320,7 +320,7 @@ export async function sendSingleEmail(params: {
 export async function sendSubmissionEmails(
   data: SubmissionEmailData
 ): Promise<MailDispatchResult> {
-  const editorEmail = process.env.EDITOR_EMAIL || "editor@bjddjournal.org";
+  const editorEmail = process.env.EDITOR_EMAIL || "sanketrl1008@gmail.com";
   const results = await Promise.all([
     sendSingleEmail({
       to: data.correspondingAuthorEmail,
@@ -396,7 +396,7 @@ export async function sendPaymentReceiptEmail(params: {
           <tr><td style="padding: 8px; border: 1px solid #e2e8f0; background: #f8fafc; font-weight: bold;">Amount Paid</td><td style="padding: 8px; border: 1px solid #e2e8f0; color: #0D7A5F; font-weight: bold;">${escapeHtml(params.currency)} ${escapeHtml(params.amount)}</td></tr>
           <tr><td style="padding: 8px; border: 1px solid #e2e8f0; background: #f8fafc; font-weight: bold;">Method</td><td style="padding: 8px; border: 1px solid #e2e8f0;">${escapeHtml(params.method)}</td></tr>
         </table>
-        <p style="font-size: 13px; color: #475569;">Please ensure your signed Copyright Transfer and Undertaking forms are emailed to editor@bjddjournal.org if not already submitted.</p>
+        <p style="font-size: 13px; color: #475569;">Please ensure your signed Copyright Transfer and Undertaking forms are emailed to sanketrl1008@gmail.com if not already submitted.</p>
       </div>
     </div>
   `;
